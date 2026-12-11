@@ -35,8 +35,8 @@
    ],
    "titulo": "Ícone escolhido por departamento",
    "departamento": "Base do Mirante",
-   "etapa": "revisao",
-   "rodada": 1,
+   "etapa": "codigo",
+   "rodada": 2,
    "desde": "2026-12-11T20:19:11.746Z",
    "aguardando": false
   }
@@ -121,8 +121,8 @@
       41
      ],
      "status": "obra",
-     "etapa": "revisao",
-     "rodada": 1,
+     "etapa": "codigo",
+     "rodada": 2,
      "desde": "2026-12-11T20:19:11.746Z"
     },
     {
@@ -560,6 +560,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T21:17:15Z",
- "mudouEm": "2026-12-11T21:17:15Z"
+ "geradoEm": "2026-12-11T21:22:24Z",
+ "mudouEm": "2026-12-11T21:22:24Z"
 }
