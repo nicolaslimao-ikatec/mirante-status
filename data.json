@@ -538,18 +538,11 @@
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-05T00:01:39.598Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [],
-   "titulo": "Menu lateral com ícones por área",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-04T23:46:35.040Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T23:40:34Z",
- "mudouEm": "2026-12-11T23:40:34Z"
+ "geradoEm": "2026-12-11T23:50:47Z",
+ "mudouEm": "2026-12-11T23:50:47Z"
 }
