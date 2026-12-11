@@ -1,8 +1,8 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 19,
-  "obra": 2,
+  "homologacao": 20,
+  "obra": 1,
   "fila": 8,
   "escopo": 1
  },
@@ -16,17 +16,6 @@
    "etapa": "testes",
    "rodada": 3,
    "desde": "2026-12-11T19:17:46.836Z",
-   "aguardando": false
-  },
-  {
-   "issues": [
-    41
-   ],
-   "titulo": "Ícone escolhido por departamento",
-   "departamento": "Base do Mirante",
-   "etapa": "codigo",
-   "rodada": 2,
-   "desde": "2026-12-11T20:19:11.746Z",
    "aguardando": false
   }
  ],
@@ -109,10 +98,8 @@
      "issues": [
       41
      ],
-     "status": "obra",
-     "etapa": "codigo",
-     "rodada": 2,
-     "desde": "2026-12-11T20:19:11.746Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T22:58:52.762Z"
     },
     {
      "titulo": "Campos do card configuráveis por departamento",
@@ -401,6 +388,15 @@
  "entregues": [
   {
    "issues": [
+    41
+   ],
+   "titulo": "Ícone escolhido por departamento",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-11T22:58:52.762Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
     44
    ],
    "titulo": "Visão geral",
@@ -556,6 +552,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T22:54:35Z",
- "mudouEm": "2026-12-11T22:54:35Z"
+ "geradoEm": "2026-12-11T22:59:45Z",
+ "mudouEm": "2026-12-11T22:59:45Z"
 }
