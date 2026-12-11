@@ -13,7 +13,7 @@
    ],
    "titulo": "Como pedir nossa ajuda",
    "departamento": "Altyn Labs",
-   "etapa": "testes",
+   "etapa": "codigo",
    "rodada": 3,
    "desde": "2026-12-11T19:17:46.836Z",
    "aguardando": false
@@ -24,10 +24,10 @@
    ],
    "titulo": "Ícone escolhido por departamento",
    "departamento": "Base do Mirante",
-   "etapa": "homologacao",
+   "etapa": "codigo",
    "rodada": 2,
    "desde": "2026-12-11T20:19:11.746Z",
-   "aguardando": true
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -110,7 +110,7 @@
       41
      ],
      "status": "obra",
-     "etapa": "homologacao",
+     "etapa": "codigo",
      "rodada": 2,
      "desde": "2026-12-11T20:19:11.746Z"
     },
@@ -227,7 +227,7 @@
       48
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "codigo",
      "rodada": 3,
      "desde": "2026-12-11T19:17:46.836Z"
     },
@@ -556,6 +556,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T22:34:03Z",
- "mudouEm": "2026-12-11T22:34:03Z"
+ "geradoEm": "2026-12-11T22:49:24Z",
+ "mudouEm": "2026-12-11T22:49:24Z"
 }
