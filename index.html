@@ -252,7 +252,7 @@
   // ---------- seções ----------
   function render(d) {
     const r = d.resumo;
-    document.getElementById('hora').innerHTML = `<span class="pulso" aria-hidden="true"></span>Conferido às ${hhmm(d.geradoEm)}`;
+    document.getElementById('hora').innerHTML = `<span class="pulso" aria-hidden="true"></span>Atualizado às ${hhmm(d.geradoEm)}`;
     const total = d.departamentos.length;
     document.getElementById('titulo').textContent = r.obra
       ? `${plural(r.obra, 'módulo em obra', 'módulos em obra')} agora.`
