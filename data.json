@@ -1,0 +1,570 @@
+{
+ "resumo": {
+  "no_ar": 0,
+  "homologacao": 18,
+  "obra": 2,
+  "fila": 9,
+  "escopo": 1
+ },
+ "agora": [
+  {
+   "issues": [
+    44
+   ],
+   "titulo": "Visão geral",
+   "departamento": "Altyn Labs",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-11T19:17:45.421Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    48
+   ],
+   "titulo": "Como pedir nossa ajuda",
+   "departamento": "Altyn Labs",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-11T19:17:46.836Z",
+   "aguardando": false
+  }
+ ],
+ "departamentos": [
+  {
+   "id": "base",
+   "nome": "Base do Mirante",
+   "descricao": "O que todos os departamentos usam: empresa, departamentos, acesso e o quadro de demandas.",
+   "modulos": [
+    {
+     "titulo": "Menu lateral com ícones por área",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-04T23:46:35.040Z"
+    },
+    {
+     "titulo": "Tela inicial de cada área",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-06T22:25:51.071Z"
+    },
+    {
+     "titulo": "Sino com menções e pedidos em destaque",
+     "issues": [
+      34
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-10T15:05:23.310Z"
+    },
+    {
+     "titulo": "Código do card com o prefixo do departamento",
+     "issues": [
+      35
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-10T15:05:23.310Z"
+    },
+    {
+     "titulo": "Desenho da empresa com departamentos",
+     "issues": [
+      36
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-10T16:16:37.694Z"
+    },
+    {
+     "titulo": "Empresa com vários departamentos e acesso por departamento",
+     "issues": [
+      37
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T12:49:27.162Z"
+    },
+    {
+     "titulo": "Menu e configuração por departamento",
+     "issues": [
+      38
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T15:44:10.882Z"
+    },
+    {
+     "titulo": "Checklist no card, com prazo e responsável",
+     "issues": [
+      43
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T16:49:58.292Z"
+    },
+    {
+     "titulo": "Papéis por departamento e departamento aberto",
+     "issues": [
+      39
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T19:31:30.855Z"
+    },
+    {
+     "titulo": "Ícone escolhido por departamento",
+     "issues": [
+      41
+     ],
+     "status": "fila",
+     "ordem": 14
+    },
+    {
+     "titulo": "Campos do card configuráveis por departamento",
+     "issues": [
+      46
+     ],
+     "status": "fila",
+     "ordem": 15
+    },
+    {
+     "titulo": "Tipos de demanda cadastrados pelo departamento",
+     "issues": [
+      45
+     ],
+     "status": "fila",
+     "ordem": 16
+    }
+   ],
+   "semItens": false
+  },
+  {
+   "id": "marketing",
+   "nome": "Marketing",
+   "descricao": "O primeiro painel: demandas, pagamentos, funil e fontes.",
+   "modulos": [
+    {
+     "titulo": "Vincular várias pessoas do grupo pelo nome",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-07T11:54:26.807Z"
+    },
+    {
+     "titulo": "Demandas mais ágeis: menções, concluir com um clique e card enxuto",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-07T22:51:11.439Z"
+    },
+    {
+     "titulo": "Organização interna do quadro de demandas",
+     "issues": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-09T12:51:44.191Z"
+    },
+    {
+     "titulo": "Funil: lançar vendas, período livre e filtros alinhados",
+     "issues": [
+      32
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-09T17:22:04.648Z"
+    }
+   ],
+   "semItens": false
+  },
+  {
+   "id": "rh",
+   "nome": "RH",
+   "descricao": "Treinamentos e as demandas do RH.",
+   "modulos": [
+    {
+     "titulo": "Área do RH com o módulo de Treinamentos",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-04T19:36:27.116Z"
+    },
+    {
+     "titulo": "Arquivar treinamento",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-08T15:48:34.093Z"
+    },
+    {
+     "titulo": "Treinamentos recorrentes",
+     "issues": [
+      42
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T17:13:05.361Z"
+    }
+   ],
+   "semItens": false
+  },
+  {
+   "id": "altyn",
+   "nome": "Altyn Labs",
+   "descricao": "Inovação e os módulos abertos ao grupo.",
+   "modulos": [
+    {
+     "titulo": "Inovação: portfólio de projetos e plano de ação",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-05T00:01:39.598Z"
+    },
+    {
+     "titulo": "Visão geral",
+     "issues": [
+      44
+     ],
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-11T19:17:45.421Z"
+    },
+    {
+     "titulo": "Como pedir nossa ajuda",
+     "issues": [
+      48
+     ],
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-11T19:17:46.836Z"
+    },
+    {
+     "titulo": "Painel aberto ao grupo, só para leitura",
+     "issues": [
+      47
+     ],
+     "status": "fila",
+     "ordem": 15
+    },
+    {
+     "titulo": "Formação, Notícias e Cursos",
+     "issues": [],
+     "status": "escopo"
+    }
+   ],
+   "semItens": false
+  },
+  {
+   "id": "io",
+   "nome": "Inteligência Operacional",
+   "descricao": "Processos e suporte: pessoas, projetos, plano de ação, reuniões e indicadores.",
+   "modulos": [
+    {
+     "titulo": "Departamento e Indicadores",
+     "issues": [
+      50
+     ],
+     "status": "fila",
+     "ordem": 10
+    },
+    {
+     "titulo": "Projetos, com o mesmo módulo Inovação",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-05T00:01:39.598Z"
+    },
+    {
+     "titulo": "Pessoas, com 9 Box",
+     "issues": [
+      51
+     ],
+     "status": "fila",
+     "ordem": 11
+    },
+    {
+     "titulo": "Plano de ação em kanban",
+     "issues": [
+      53
+     ],
+     "status": "fila",
+     "ordem": 12
+    },
+    {
+     "titulo": "Reuniões com calendário e recorrência",
+     "issues": [
+      54
+     ],
+     "status": "fila",
+     "ordem": 12
+    },
+    {
+     "titulo": "Plano de ação gerado da transcrição da reunião",
+     "issues": [
+      55
+     ],
+     "status": "fila",
+     "ordem": 13
+    }
+   ],
+   "semItens": false
+  },
+  {
+   "id": "suporte",
+   "nome": "Suporte",
+   "descricao": "O time mandou o que precisa. As etapas entram no roadmap depois do desenho.",
+   "modulos": [],
+   "semItens": true
+  },
+  {
+   "id": "cx",
+   "nome": "CX",
+   "descricao": "O time mandou o que precisa. As etapas entram no roadmap depois do desenho.",
+   "modulos": [],
+   "semItens": true
+  }
+ ],
+ "proximos": [
+  {
+   "itens": [
+    {
+     "issues": [
+      50
+     ],
+     "titulo": "Departamento e Indicadores",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      51
+     ],
+     "titulo": "Pessoas, com 9 Box",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      53
+     ],
+     "titulo": "Plano de ação em kanban",
+     "departamento": "Inteligência Operacional"
+    },
+    {
+     "issues": [
+      54
+     ],
+     "titulo": "Reuniões com calendário e recorrência",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      55
+     ],
+     "titulo": "Plano de ação gerado da transcrição da reunião",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      41
+     ],
+     "titulo": "Ícone escolhido por departamento",
+     "departamento": "Base do Mirante"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      46
+     ],
+     "titulo": "Campos do card configuráveis por departamento",
+     "departamento": "Base do Mirante"
+    },
+    {
+     "issues": [
+      47
+     ],
+     "titulo": "Painel aberto ao grupo, só para leitura",
+     "departamento": "Altyn Labs"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      45
+     ],
+     "titulo": "Tipos de demanda cadastrados pelo departamento",
+     "departamento": "Base do Mirante"
+    }
+   ]
+  }
+ ],
+ "entregues": [
+  {
+   "issues": [
+    39
+   ],
+   "titulo": "Papéis por departamento e departamento aberto",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-11T19:31:30.855Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    42
+   ],
+   "titulo": "Treinamentos recorrentes",
+   "departamento": "RH",
+   "quando": "2026-12-11T17:13:05.361Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    43
+   ],
+   "titulo": "Checklist no card, com prazo e responsável",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-11T16:49:58.292Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    38
+   ],
+   "titulo": "Menu e configuração por departamento",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-11T15:44:10.882Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    37
+   ],
+   "titulo": "Empresa com vários departamentos e acesso por departamento",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-11T12:49:27.162Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    36
+   ],
+   "titulo": "Desenho da empresa com departamentos",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-10T16:16:37.694Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    34
+   ],
+   "titulo": "Sino com menções e pedidos em destaque",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-10T15:05:23.310Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    35
+   ],
+   "titulo": "Código do card com o prefixo do departamento",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-10T15:05:23.310Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    32
+   ],
+   "titulo": "Funil: lançar vendas, período livre e filtros alinhados",
+   "departamento": "Marketing",
+   "quando": "2026-12-09T17:22:04.648Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "titulo": "Organização interna do quadro de demandas",
+   "departamento": "Marketing",
+   "quando": "2026-12-09T12:51:44.191Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Arquivar treinamento",
+   "departamento": "RH",
+   "quando": "2026-12-08T15:48:34.093Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Demandas mais ágeis: menções, concluir com um clique e card enxuto",
+   "departamento": "Marketing",
+   "quando": "2026-12-07T22:51:11.439Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Vincular várias pessoas do grupo pelo nome",
+   "departamento": "Marketing",
+   "quando": "2026-12-07T11:54:26.807Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Tela inicial de cada área",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-06T22:25:51.071Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Inovação: portfólio de projetos e plano de ação",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-05T00:01:39.598Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Projetos, com o mesmo módulo Inovação",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-05T00:01:39.598Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Menu lateral com ícones por área",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-04T23:46:35.040Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [],
+   "titulo": "Área do RH com o módulo de Treinamentos",
+   "departamento": "RH",
+   "quando": "2026-12-04T19:36:27.116Z",
+   "status": "homologacao"
+  }
+ ],
+ "producao": {
+  "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
+ },
+ "geradoEm": "2026-12-11T19:33:29Z",
+ "mudouEm": "2026-12-11T19:33:29Z"
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirante: obras dos painéis</title>
+<meta name="description" content="Como está a construção dos painéis de cada departamento no Mirante.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ceu: #dfe8ee;
+    --papel: #f4f7f9;
+    --tinta: #1b3550;
+    --tinta-2: #4d6378;
+    --aco: #5e8db3;
+    --obra: #f2b134;
+    --contorno: #8ea1b1;
+    --chao: #b9c7d2;
+    --fonte: "Overpass", "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--papel); color: var(--tinta); font-family: var(--fonte); font-size: 17px; line-height: 1.5; }
+  body { margin: 0; }
+  a { color: inherit; }
+  .faixa { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  header.topo { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 28px; flex-wrap: wrap; }
+  .marca { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
+  .marca span { font-weight: 400; color: var(--tinta-2); }
+  .hora { color: var(--tinta-2); font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+  .hora .pulso { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--obra); margin-right: 8px; vertical-align: 1px; }
+
+  .ceu { background: var(--ceu); margin-top: 22px; }
+  .ceu .faixa { padding-top: 40px; }
+  h1 { font-weight: 800; font-size: clamp(2.1rem, 5.4vw, 3.6rem); line-height: 1.02; letter-spacing: -0.025em; margin: 0; max-width: 16ch; }
+  .lede { font-size: 1.12rem; color: var(--tinta-2); margin: 14px 0 0; max-width: 60ch; }
+  .horizonte { overflow-x: auto; margin-top: 18px; padding-bottom: 14px; -webkit-overflow-scrolling: touch; }
+  .arraste { display: none; font-size: 0.82rem; color: var(--tinta-2); margin: 0; }
+  .horizonte svg { display: block; min-width: 760px; width: 100%; height: auto; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 16px 0 22px; margin: 0; list-style: none; font-size: 0.86rem; color: var(--tinta-2); }
+  .legenda li { display: flex; align-items: center; gap: 8px; }
+
+  .amostra { flex: none; display: inline-block; width: 22px; height: 13px; border-radius: 2px; }
+  .s-no_ar { background: var(--tinta); }
+  .s-homologacao { background: var(--aco); }
+  .s-obra { background: repeating-linear-gradient(135deg, var(--obra) 0 5px, #d99a1e 5px 8px); }
+  .s-fila { border: 1.5px dashed var(--contorno); }
+  .s-escopo { border: 1.5px dotted var(--contorno); opacity: 0.8; }
+
+  section.bloco { padding: 52px 0 8px; }
+  h2 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.015em; margin: 0 0 4px; }
+  .sub { color: var(--tinta-2); margin: 0 0 22px; max-width: 64ch; }
+
+  /* em obra agora */
+  .obras { list-style: none; margin: 0; padding: 0; display: grid; gap: 26px; }
+  .obra-tit { font-weight: 600; font-size: 1.05rem; margin: 0; }
+  .obra-tit small { font-weight: 400; color: var(--tinta-2); font-size: 0.9rem; margin-left: 6px; }
+  .obra-meta { color: var(--tinta-2); font-size: 0.9rem; margin: 2px 0 10px; }
+  .trilho { display: grid; grid-template-columns: repeat(6, 1fr); list-style: none; padding: 0; margin: 0; max-width: 760px; }
+  .trilho li { position: relative; padding-top: 22px; font-size: 0.8rem; color: var(--tinta-2); }
+  .trilho li::before { content: ""; position: absolute; top: 6px; left: 0; right: 0; height: 3px; background: var(--chao); }
+  .trilho li::after { content: ""; position: absolute; top: 0; left: 0; width: 15px; height: 15px; border-radius: 50%; background: var(--papel); border: 2.5px solid var(--chao); }
+  .trilho li.feito::before, .trilho li.feito::after { background: var(--tinta); border-color: var(--tinta); }
+  .trilho li.feito { color: var(--tinta); }
+  .trilho li.aqui { color: var(--tinta); font-weight: 600; }
+  .trilho li.aqui::before { background: linear-gradient(90deg, var(--obra) 50%, var(--chao) 50%); }
+  .trilho li.aqui::after { background: var(--obra); border-color: #c98a12; width: 17px; height: 17px; top: -1px; }
+  .vazio { color: var(--tinta-2); margin: 0; }
+
+  /* departamentos */
+  .deptos { columns: 3 300px; column-gap: 56px; }
+  .depto { break-inside: avoid; margin-bottom: 44px; }
+  .depto h3 { font-size: 1.15rem; font-weight: 800; margin: 0; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; border-bottom: 2px solid var(--tinta); padding-bottom: 6px; }
+  .depto h3 small { font-weight: 400; font-size: 0.85rem; color: var(--tinta-2); white-space: nowrap; }
+  .depto p { color: var(--tinta-2); font-size: 0.92rem; margin: 8px 0 10px; }
+  .mods { list-style: none; margin: 0; padding: 0; }
+  .mods li { display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #dde4ea; font-size: 0.93rem; }
+  .mods li .amostra { transform: translateY(1px); }
+  .mods .st { color: var(--tinta-2); font-size: 0.82rem; white-space: nowrap; }
+  .num { color: var(--tinta-2); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+
+  /* próximas etapas */
+  .etapas { margin: 0; padding: 0 0 0 1.6em; display: grid; gap: 14px; max-width: 780px; }
+  .etapas li::marker { font-weight: 800; color: var(--tinta-2); }
+  .etapas ul { list-style: none; margin: 0; padding: 0; }
+  .etapas ul li { padding: 1px 0; }
+  .etapas .dep { color: var(--tinta-2); }
+
+  /* entregues */
+  .dias { display: grid; gap: 18px; max-width: 780px; }
+  .dia h3 { font-size: 0.95rem; font-weight: 600; color: var(--tinta-2); margin: 0 0 4px; }
+  .dia ul { list-style: none; margin: 0; padding: 0; }
+  .dia li { padding: 4px 0; display: flex; gap: 10px; align-items: baseline; }
+
+  footer { margin-top: 64px; padding: 26px 0 40px; border-top: 1px solid var(--chao); color: var(--tinta-2); font-size: 0.86rem; }
+  footer p { margin: 0 0 6px; max-width: 72ch; }
+  .erro { background: #fff4dc; border-left: 4px solid var(--obra); padding: 10px 14px; margin: 18px 0 0; }
+
+  .gancho { animation: sobe 3.2s ease-in-out infinite; }
+  @keyframes sobe { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(9px); } }
+  @media (prefers-reduced-motion: reduce) { .gancho { animation: none; } }
+  @media (max-width: 560px) {
+    html { font-size: 16px; }
+    .trilho li { font-size: 0.68rem; }
+    .arraste { display: block; }
+  }
+</style>
+</head>
+<body>
+<header class="faixa topo">
+  <div class="marca">Mirante <span>obras dos painéis da Ikatec</span></div>
+  <div class="hora" id="hora"><span class="pulso" aria-hidden="true"></span>carregando</div>
+</header>
+
+<div class="ceu">
+  <div class="faixa">
+    <h1 id="titulo">Os painéis de cada departamento, em construção.</h1>
+    <p class="lede" id="lede"></p>
+    <div id="aviso"></div>
+  </div>
+  <div class="faixa horizonte" id="horizonte" role="img" aria-label="Cada prédio é um departamento; cada andar, um módulo do painel."></div>
+  <div class="faixa">
+    <p class="arraste">Arraste o desenho para o lado para ver todos os departamentos.</p>
+    <ul class="legenda">
+      <li><span class="amostra s-no_ar"></span>No ar</li>
+      <li><span class="amostra s-homologacao"></span>Em teste</li>
+      <li><span class="amostra s-obra"></span>Em obra</li>
+      <li><span class="amostra s-fila"></span>Na fila</li>
+      <li><span class="amostra s-escopo"></span>Em desenho</li>
+    </ul>
+  </div>
+</div>
+
+<main class="faixa">
+  <section class="bloco" aria-labelledby="h-agora">
+    <h2 id="h-agora">Em obra agora</h2>
+    <p class="sub">Cada módulo passa por estas etapas. Pronto, ele vai para o ambiente de teste, e depois para o ar.</p>
+    <ul class="obras" id="agora"></ul>
+  </section>
+
+  <section class="bloco" aria-labelledby="h-deptos">
+    <h2 id="h-deptos">Por departamento</h2>
+    <p class="sub">Todos os departamentos usam a mesma base. Cada um liga os módulos de que precisa.</p>
+    <div class="deptos" id="deptos"></div>
+  </section>
+
+  <section class="bloco" aria-labelledby="h-proximos">
+    <h2 id="h-proximos">Próximas etapas</h2>
+    <p class="sub">Nesta ordem. Os módulos de uma mesma etapa são construídos juntos.</p>
+    <ol class="etapas" id="proximos"></ol>
+  </section>
+
+  <section class="bloco" aria-labelledby="h-entregues">
+    <h2 id="h-entregues">Entregues nos últimos 7 dias</h2>
+    <div class="dias" id="entregues"></div>
+  </section>
+
+  <footer>
+    <p><strong>Em teste</strong> quer dizer que o módulo está pronto e já funciona no ambiente de teste, com dados reais. Ele espera a revisão antes de ir <strong>ao ar</strong>, na produção, para todo mundo.</p>
+    <p>A página se atualiza sozinha. Os dados vêm do roadmap de construção e do repositório do Mirante.</p>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const NOMES = { no_ar: 'No ar', homologacao: 'Em teste', obra: 'Em obra', fila: 'Na fila', escopo: 'Em desenho' };
+  const ETAPAS = [['preparo', 'Preparo'], ['codigo', 'Código'], ['revisao', 'Revisão'], ['testes', 'Verificação'], ['homologacao', 'Em teste'], ['no_ar', 'No ar']];
+  const ORDEM_ANDAR = ['no_ar', 'homologacao', 'obra', 'fila', 'escopo'];
+  const fuso = { timeZone: 'America/Sao_Paulo' };
+  const hhmm = iso => new Date(iso).toLocaleTimeString('pt-BR', { ...fuso, hour: '2-digit', minute: '2-digit' });
+  const dia = iso => new Date(iso).toLocaleDateString('pt-BR', { ...fuso, day: 'numeric', month: 'numeric' });
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const nums = ns => ns && ns.length ? (ns.length > 2 ? `#${ns[0]}–#${ns[ns.length - 1]}` : ns.map(n => '#' + n).join(', ')) : '';
+  const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+
+  function nomeDoDia(iso) {
+    const d = new Date(iso);
+    const chave = x => x.toLocaleDateString('pt-BR', fuso);
+    const hoje = new Date(), ontem = new Date(Date.now() - 864e5);
+    if (chave(d) === chave(hoje)) return 'Hoje';
+    if (chave(d) === chave(ontem)) return 'Ontem';
+    const s = d.toLocaleDateString('pt-BR', { ...fuso, weekday: 'long', day: 'numeric', month: 'numeric' });
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+
+  // ---------- horizonte ----------
+  function horizonte(deptos) {
+    const W = 104, GAP = 38, AND = 22, BASE_TOPO = 74, ROT = 52;
+    const maxAnd = Math.max(8, ...deptos.map(d => d.modulos.length));
+    const H = BASE_TOPO + maxAnd * AND + ROT;
+    const chao = H - ROT;
+    const largura = deptos.length * (W + GAP) + GAP;
+    let s = `<svg viewBox="0 0 ${largura} ${H}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="8" height="8" fill="#f2b134"/><rect width="3" height="8" fill="#d99a1e"/></pattern></defs>
+      <rect x="0" y="${chao}" width="${largura}" height="${ROT}" fill="#c6d3dc"/>
+      <line x1="0" x2="${largura}" y1="${chao}" y2="${chao}" stroke="#1b3550" stroke-width="2"/>`;
+    deptos.forEach((d, i) => {
+      const x = GAP + i * (W + GAP);
+      const mods = [...d.modulos].sort((a, b) => ORDEM_ANDAR.indexOf(a.status) - ORDEM_ANDAR.indexOf(b.status));
+      if (!mods.length) {
+        // terreno com placa: escopo recebido
+        s += `<g><line x1="${x + 6}" x2="${x + W - 6}" y1="${chao - 10}" y2="${chao - 10}" stroke="#8ea1b1" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <line x1="${x + W / 2}" x2="${x + W / 2}" y1="${chao}" y2="${chao - 40}" stroke="#1b3550" stroke-width="2"/>
+          <rect x="${x + 12}" y="${chao - 70}" width="${W - 24}" height="34" rx="2" fill="#f4f7f9" stroke="#1b3550" stroke-width="1.5"/>
+          <text x="${x + W / 2}" y="${chao - 55}" text-anchor="middle" font-size="10" font-weight="600" fill="#1b3550">escopo</text>
+          <text x="${x + W / 2}" y="${chao - 43}" text-anchor="middle" font-size="10" font-weight="600" fill="#1b3550">recebido</text>
+          <title>${esc(d.nome)}: escopo recebido</title></g>`;
+      }
+      mods.forEach((m, k) => {
+        const y = chao - (k + 1) * AND;
+        const tip = `${esc(m.titulo)}${m.issues && m.issues.length ? ' (' + nums(m.issues) + ')' : ''}: ${NOMES[m.status].toLowerCase()}`;
+        let fill = 'none', stroke = 'none', dash = '';
+        if (m.status === 'no_ar') fill = '#1b3550';
+        else if (m.status === 'homologacao') fill = '#5e8db3';
+        else if (m.status === 'obra') fill = 'url(#hachura)';
+        else { stroke = '#8ea1b1'; dash = m.status === 'escopo' ? '1.5 3' : '5 4'; }
+        s += `<g><rect x="${x + 1}" y="${y + 1.5}" width="${W - 2}" height="${AND - 3}" fill="${fill}" stroke="${stroke}" stroke-width="1.5" ${dash ? `stroke-dasharray="${dash}"` : ''}/>`;
+        if (m.status === 'no_ar' || m.status === 'homologacao') {
+          for (let j = 0; j < 5; j++) s += `<rect x="${x + 10 + j * 18}" y="${y + 7}" width="9" height="8" fill="${m.status === 'no_ar' ? '#f2d98a' : '#dfe8ee'}" opacity="${m.status === 'no_ar' ? 0.9 : 0.55}"/>`;
+        }
+        s += `<title>${tip}</title></g>`;
+      });
+      // guindaste sobre os prédios com obra agora
+      if (mods.some(m => m.status === 'obra')) {
+        const topo = chao - mods.length * AND;
+        const mx = x + W + 12, alto = topo - 34;
+        s += `<g stroke="#1b3550" stroke-width="2" fill="none">
+          <line x1="${mx}" x2="${mx}" y1="${chao}" y2="${alto}"/>
+          <line x1="${mx - 3}" x2="${mx + 3}" y1="${chao}" y2="${chao}"/>
+          <line x1="${mx - 64}" x2="${mx + 18}" y1="${alto}" y2="${alto}"/>
+          <line x1="${mx}" x2="${mx - 40}" y1="${alto - 12}" y2="${alto}" stroke-width="1"/>
+          <line x1="${mx}" x2="${mx + 18}" y1="${alto - 12}" y2="${alto}" stroke-width="1"/>
+          <line x1="${mx}" x2="${mx}" y1="${alto}" y2="${alto - 12}"/>
+          <rect x="${mx + 10}" y="${alto + 2}" width="8" height="7" fill="#1b3550"/>
+          <g class="gancho"><line x1="${mx - 50}" x2="${mx - 50}" y1="${alto}" y2="${topo - 14}" stroke-width="1"/>
+          <rect x="${mx - 54}" y="${topo - 14}" width="8" height="6" fill="#f2b134" stroke-width="1"/></g></g>`;
+      }
+      // rótulo
+      const prontos = d.modulos.filter(m => m.status === 'no_ar' || m.status === 'homologacao').length;
+      const palavras = d.nome.split(' ');
+      const linhas = palavras.length > 1 && d.nome.length > 13 ? [palavras.slice(0, Math.ceil(palavras.length / 2)).join(' '), palavras.slice(Math.ceil(palavras.length / 2)).join(' ')] : [d.nome];
+      linhas.forEach((l, li) => { s += `<text x="${x}" y="${chao + 18 + li * 14}" font-size="12.5" font-weight="800" fill="#1b3550">${esc(l)}</text>`; });
+      const linhaConta = d.modulos.length ? `${prontos} de ${d.modulos.length} prontos` : 'próximo painel';
+      s += `<text x="${x}" y="${chao + 18 + linhas.length * 14}" font-size="11" fill="#4d6378">${linhaConta}</text>`;
+    });
+    return s + '</svg>';
+  }
+
+  // ---------- seções ----------
+  function render(d) {
+    const r = d.resumo;
+    document.getElementById('hora').innerHTML = `<span class="pulso" aria-hidden="true"></span>Conferido às ${hhmm(d.geradoEm)}`;
+    const total = d.departamentos.length;
+    document.getElementById('titulo').textContent = r.obra
+      ? `${plural(r.obra, 'módulo em obra', 'módulos em obra')} agora.`
+      : `Os painéis de ${total} departamentos, em construção.`;
+    const prod = d.producao && d.producao.ultimaAtualizacao ? ` A produção foi atualizada pela última vez em ${dia(d.producao.ultimaAtualizacao)}.` : '';
+    const noAr = r.no_ar ? `, ${r.no_ar} no ar` : '';
+    document.getElementById('lede').textContent =
+      `Painéis de ${total} departamentos. ${plural(r.homologacao, 'módulo pronto está', 'módulos prontos estão')} em teste${noAr} e ${r.fila} na fila.${prod}`;
+    document.getElementById('horizonte').innerHTML = horizonte(d.departamentos);
+
+    const ag = document.getElementById('agora');
+    ag.innerHTML = d.agora.length ? d.agora.map(a => {
+      const idx = ETAPAS.findIndex(e => e[0] === a.etapa);
+      const nota = a.aguardando ? 'pronto, esperando a liberação para o ambiente de teste'
+        : (a.etapa === 'codigo' && a.rodada > 1 ? `código, rodada ${a.rodada}` : ETAPAS[idx][1].toLowerCase());
+      return `<li><p class="obra-tit">${esc(a.titulo)}<small>${nums(a.issues)}</small></p>
+        <p class="obra-meta">${esc(a.departamento)}. Começou às ${hhmm(a.desde)}${dia(a.desde) !== dia(new Date().toISOString()) ? ' de ' + dia(a.desde) : ''}; agora em ${esc(nota)}.</p>
+        <ol class="trilho">${ETAPAS.map((e, k) => `<li class="${k < idx ? 'feito' : k === idx ? 'aqui' : ''}">${e[1]}</li>`).join('')}</ol></li>`;
+    }).join('') : '<li class="vazio">Nada em obra neste momento. A próxima etapa começa assim que houver vaga.</li>';
+
+    document.getElementById('deptos').innerHTML = d.departamentos.map(dp => {
+      const prontos = dp.modulos.filter(m => m.status === 'no_ar' || m.status === 'homologacao').length;
+      const conta = dp.modulos.length ? `${prontos} de ${dp.modulos.length} prontos` : 'escopo recebido';
+      const lista = dp.modulos.length ? `<ul class="mods">${dp.modulos.map(m => `<li><span class="amostra s-${m.status}"></span>
+          <span>${esc(m.titulo)} <span class="num">${nums(m.issues)}</span></span><span class="st">${NOMES[m.status]}</span></li>`).join('')}</ul>` : '';
+      return `<article class="depto"><h3>${esc(dp.nome)}<small>${conta}</small></h3><p>${esc(dp.descricao)}</p>${lista}</article>`;
+    }).join('');
+
+    document.getElementById('proximos').innerHTML = d.proximos.length ? d.proximos.map(p =>
+      `<li><ul>${p.itens.map(i => `<li><span class="dep">${esc(i.departamento)}:</span> ${esc(i.titulo)} <span class="num">${nums(i.issues)}</span></li>`).join('')}</ul></li>`
+    ).join('') : '<li class="vazio">Nada na fila. As próximas etapas entram quando o desenho dos novos painéis for aprovado.</li>';
+
+    const grupos = {};
+    d.entregues.forEach(e => { (grupos[nomeDoDia(e.quando)] = grupos[nomeDoDia(e.quando)] || []).push(e); });
+    document.getElementById('entregues').innerHTML = Object.keys(grupos).length ? Object.entries(grupos).map(([nome, es]) =>
+      `<div class="dia"><h3>${nome}</h3><ul>${es.map(e => `<li><span class="amostra s-${e.status}"></span><span>${esc(e.titulo)} <span class="dep num">${esc(e.departamento)}</span></span></li>`).join('')}</ul></div>`
+    ).join('') : '<p class="vazio">Nenhuma entrega nos últimos 7 dias.</p>';
+  }
+
+  async function carregar() {
+    if (window.__DADOS) { render(window.__DADOS); return; }  // só na conferência local
+    try {
+      const resp = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!resp.ok) throw new Error(resp.status);
+      render(await resp.json());
+      document.getElementById('aviso').innerHTML = '';
+    } catch (e) {
+      document.getElementById('aviso').innerHTML = '<p class="erro">Não deu para carregar os dados agora. A página tenta de novo em 2 minutos.</p>';
+    }
+  }
+  carregar();
+  setInterval(carregar, 120000);
+})();
+</script>
+</body>
+</html>
