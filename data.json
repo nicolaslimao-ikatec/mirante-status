@@ -24,7 +24,7 @@
    ],
    "titulo": "Como pedir nossa ajuda",
    "departamento": "Altyn Labs",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 2,
    "desde": "2026-12-11T19:17:46.836Z",
    "aguardando": false
@@ -227,7 +227,7 @@
       48
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 2,
      "desde": "2026-12-11T19:17:46.836Z"
     },
@@ -558,6 +558,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T20:10:37Z",
- "mudouEm": "2026-12-11T20:10:37Z"
+ "geradoEm": "2026-12-11T20:15:46Z",
+ "mudouEm": "2026-12-11T20:15:46Z"
 }
