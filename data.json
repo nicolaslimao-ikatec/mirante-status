@@ -2,8 +2,8 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 20,
-  "obra": 1,
-  "fila": 8,
+  "obra": 2,
+  "fila": 7,
   "escopo": 1
  },
  "agora": [
@@ -17,6 +17,17 @@
    "rodada": 3,
    "desde": "2026-12-11T19:17:46.836Z",
    "aguardando": true
+  },
+  {
+   "issues": [
+    50
+   ],
+   "titulo": "Departamento e Indicadores",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-11T23:33:45.913Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -244,8 +255,10 @@
      "issues": [
       50
      ],
-     "status": "fila",
-     "ordem": 10
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-11T23:33:45.913Z"
     },
     {
      "titulo": "Projetos, com o mesmo módulo Inovação",
@@ -304,17 +317,6 @@
   }
  ],
  "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      50
-     ],
-     "titulo": "Departamento e Indicadores",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
   {
    "itens": [
     {
@@ -552,6 +554,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T23:15:03Z",
- "mudouEm": "2026-12-11T23:15:03Z"
+ "geradoEm": "2026-12-11T23:35:25Z",
+ "mudouEm": "2026-12-11T23:35:25Z"
 }
