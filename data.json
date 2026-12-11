@@ -553,18 +553,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-04T23:46:35.040Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [],
-   "titulo": "Área do RH com o módulo de Treinamentos",
-   "departamento": "RH",
-   "quando": "2026-12-04T19:36:27.116Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T19:33:29Z",
- "mudouEm": "2026-12-11T19:33:29Z"
+ "geradoEm": "2026-12-11T19:39:44Z",
+ "mudouEm": "2026-12-11T19:39:44Z"
 }
