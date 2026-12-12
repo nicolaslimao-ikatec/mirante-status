@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#0c1218">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mirante: obras dos painéis</title>
 <meta name="description" content="Como está a construção dos painéis de cada departamento no Mirante.">
@@ -10,18 +11,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ceu: #dfe8ee;
-    --papel: #f4f7f9;
-    --tinta: #1b3550;
-    --tinta-2: #4d6378;
-    --aco: #5e8db3;
+    --ceu: #131c26;
+    --papel: #0c1218;
+    --tinta: #e6ecf1;
+    --tinta-2: #97a9b8;
+    --aco: #4f86b8;
     --obra: #f2b134;
-    --contorno: #8ea1b1;
-    --chao: #b9c7d2;
+    --contorno: #6a7e91;
+    --chao: #2a3744;
+    --linha: #1f2b37;
+    --predio: #2c4762;
     --fonte: "Overpass", "Segoe UI", system-ui, sans-serif;
   }
   * { box-sizing: border-box; }
-  html { background: var(--papel); color: var(--tinta); font-family: var(--fonte); font-size: 17px; line-height: 1.5; }
+  html { color-scheme: dark; background: var(--papel); color: var(--tinta); font-family: var(--fonte); font-size: 17px; line-height: 1.5; }
   body { margin: 0; }
   a { color: inherit; }
   .faixa { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
@@ -43,7 +46,7 @@
   .legenda li { display: flex; align-items: center; gap: 8px; }
 
   .amostra { flex: none; display: inline-block; width: 22px; height: 13px; border-radius: 2px; }
-  .s-no_ar { background: var(--tinta); }
+  .s-no_ar { background: var(--predio); box-shadow: inset 0 0 0 1px #47698b; }
   .s-homologacao { background: var(--aco); }
   .s-obra { background: repeating-linear-gradient(135deg, var(--obra) 0 5px, #d99a1e 5px 8px); }
   .s-fila { border: 1.5px dashed var(--contorno); }
@@ -76,7 +79,7 @@
   .depto h3 small { font-weight: 400; font-size: 0.85rem; color: var(--tinta-2); white-space: nowrap; }
   .depto p { color: var(--tinta-2); font-size: 0.92rem; margin: 8px 0 10px; }
   .mods { list-style: none; margin: 0; padding: 0; }
-  .mods li { display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #dde4ea; font-size: 0.93rem; }
+  .mods li { display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--linha); font-size: 0.93rem; }
   .mods li .amostra { transform: translateY(1px); }
   .mods .st { color: var(--tinta-2); font-size: 0.82rem; white-space: nowrap; }
   .num { color: var(--tinta-2); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
@@ -96,7 +99,7 @@
 
   footer { margin-top: 64px; padding: 26px 0 40px; border-top: 1px solid var(--chao); color: var(--tinta-2); font-size: 0.86rem; }
   footer p { margin: 0 0 6px; max-width: 72ch; }
-  .erro { background: #fff4dc; border-left: 4px solid var(--obra); padding: 10px 14px; margin: 18px 0 0; }
+  .erro { background: #33270f; border-left: 4px solid var(--obra); padding: 10px 14px; margin: 18px 0 0; }
 
   .gancho { animation: sobe 3.2s ease-in-out infinite; }
   @keyframes sobe { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(9px); } }
@@ -195,31 +198,31 @@
     let s = `<svg viewBox="0 0 ${largura} ${H}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <defs><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
         <rect width="8" height="8" fill="#f2b134"/><rect width="3" height="8" fill="#d99a1e"/></pattern></defs>
-      <rect x="0" y="${chao}" width="${largura}" height="${ROT}" fill="#c6d3dc"/>
-      <line x1="0" x2="${largura}" y1="${chao}" y2="${chao}" stroke="#1b3550" stroke-width="2"/>`;
+      <rect x="0" y="${chao}" width="${largura}" height="${ROT}" fill="#18222d"/>
+      <line x1="0" x2="${largura}" y1="${chao}" y2="${chao}" stroke="#4a6178" stroke-width="2"/>`;
     deptos.forEach((d, i) => {
       const x = GAP + i * (W + GAP);
       const mods = [...d.modulos].sort((a, b) => ORDEM_ANDAR.indexOf(a.status) - ORDEM_ANDAR.indexOf(b.status));
       if (!mods.length) {
         // terreno com placa: escopo recebido
-        s += `<g><line x1="${x + 6}" x2="${x + W - 6}" y1="${chao - 10}" y2="${chao - 10}" stroke="#8ea1b1" stroke-width="1.5" stroke-dasharray="3 4"/>
-          <line x1="${x + W / 2}" x2="${x + W / 2}" y1="${chao}" y2="${chao - 40}" stroke="#1b3550" stroke-width="2"/>
-          <rect x="${x + 12}" y="${chao - 70}" width="${W - 24}" height="34" rx="2" fill="#f4f7f9" stroke="#1b3550" stroke-width="1.5"/>
-          <text x="${x + W / 2}" y="${chao - 55}" text-anchor="middle" font-size="10" font-weight="600" fill="#1b3550">escopo</text>
-          <text x="${x + W / 2}" y="${chao - 43}" text-anchor="middle" font-size="10" font-weight="600" fill="#1b3550">recebido</text>
+        s += `<g><line x1="${x + 6}" x2="${x + W - 6}" y1="${chao - 10}" y2="${chao - 10}" stroke="#6a7e91" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <line x1="${x + W / 2}" x2="${x + W / 2}" y1="${chao}" y2="${chao - 40}" stroke="#8ea3b6" stroke-width="2"/>
+          <rect x="${x + 12}" y="${chao - 70}" width="${W - 24}" height="34" rx="2" fill="#18222d" stroke="#8ea3b6" stroke-width="1.5"/>
+          <text x="${x + W / 2}" y="${chao - 55}" text-anchor="middle" font-size="10" font-weight="600" fill="#e6ecf1">escopo</text>
+          <text x="${x + W / 2}" y="${chao - 43}" text-anchor="middle" font-size="10" font-weight="600" fill="#e6ecf1">recebido</text>
           <title>${esc(d.nome)}: escopo recebido</title></g>`;
       }
       mods.forEach((m, k) => {
         const y = chao - (k + 1) * AND;
         const tip = `${esc(m.titulo)}${m.issues && m.issues.length ? ' (' + nums(m.issues) + ')' : ''}: ${NOMES[m.status].toLowerCase()}`;
         let fill = 'none', stroke = 'none', dash = '';
-        if (m.status === 'no_ar') fill = '#1b3550';
-        else if (m.status === 'homologacao') fill = '#5e8db3';
+        if (m.status === 'no_ar') { fill = '#2c4762'; stroke = '#47698b'; }
+        else if (m.status === 'homologacao') fill = '#4f86b8';
         else if (m.status === 'obra') fill = 'url(#hachura)';
-        else { stroke = '#8ea1b1'; dash = m.status === 'escopo' ? '1.5 3' : '5 4'; }
+        else { stroke = '#6a7e91'; dash = m.status === 'escopo' ? '1.5 3' : '5 4'; }
         s += `<g><rect x="${x + 1}" y="${y + 1.5}" width="${W - 2}" height="${AND - 3}" fill="${fill}" stroke="${stroke}" stroke-width="1.5" ${dash ? `stroke-dasharray="${dash}"` : ''}/>`;
         if (m.status === 'no_ar' || m.status === 'homologacao') {
-          for (let j = 0; j < 5; j++) s += `<rect x="${x + 10 + j * 18}" y="${y + 7}" width="9" height="8" fill="${m.status === 'no_ar' ? '#f2d98a' : '#dfe8ee'}" opacity="${m.status === 'no_ar' ? 0.9 : 0.55}"/>`;
+          for (let j = 0; j < 5; j++) s += `<rect x="${x + 10 + j * 18}" y="${y + 7}" width="9" height="8" fill="${m.status === 'no_ar' ? '#f2d98a' : '#dfe8ee'}" opacity="${m.status === 'no_ar' ? 0.95 : 0.5}"/>`;
         }
         s += `<title>${tip}</title></g>`;
       });
@@ -227,14 +230,14 @@
       if (mods.some(m => m.status === 'obra')) {
         const topo = chao - mods.length * AND;
         const mx = x + W + 12, alto = topo - 34;
-        s += `<g stroke="#1b3550" stroke-width="2" fill="none">
+        s += `<g stroke="#8ea3b6" stroke-width="2" fill="none">
           <line x1="${mx}" x2="${mx}" y1="${chao}" y2="${alto}"/>
           <line x1="${mx - 3}" x2="${mx + 3}" y1="${chao}" y2="${chao}"/>
           <line x1="${mx - 64}" x2="${mx + 18}" y1="${alto}" y2="${alto}"/>
           <line x1="${mx}" x2="${mx - 40}" y1="${alto - 12}" y2="${alto}" stroke-width="1"/>
           <line x1="${mx}" x2="${mx + 18}" y1="${alto - 12}" y2="${alto}" stroke-width="1"/>
           <line x1="${mx}" x2="${mx}" y1="${alto}" y2="${alto - 12}"/>
-          <rect x="${mx + 10}" y="${alto + 2}" width="8" height="7" fill="#1b3550"/>
+          <rect x="${mx + 10}" y="${alto + 2}" width="8" height="7" fill="#8ea3b6"/>
           <g class="gancho"><line x1="${mx - 50}" x2="${mx - 50}" y1="${alto}" y2="${topo - 14}" stroke-width="1"/>
           <rect x="${mx - 54}" y="${topo - 14}" width="8" height="6" fill="#f2b134" stroke-width="1"/></g></g>`;
       }
@@ -242,9 +245,9 @@
       const prontos = d.modulos.filter(m => m.status === 'no_ar' || m.status === 'homologacao').length;
       const palavras = d.nome.split(' ');
       const linhas = palavras.length > 1 && d.nome.length > 13 ? [palavras.slice(0, Math.ceil(palavras.length / 2)).join(' '), palavras.slice(Math.ceil(palavras.length / 2)).join(' ')] : [d.nome];
-      linhas.forEach((l, li) => { s += `<text x="${x}" y="${chao + 18 + li * 14}" font-size="12.5" font-weight="800" fill="#1b3550">${esc(l)}</text>`; });
+      linhas.forEach((l, li) => { s += `<text x="${x}" y="${chao + 18 + li * 14}" font-size="12.5" font-weight="800" fill="#e6ecf1">${esc(l)}</text>`; });
       const linhaConta = d.modulos.length ? `${prontos} de ${d.modulos.length} prontos` : 'próximo painel';
-      s += `<text x="${x}" y="${chao + 18 + linhas.length * 14}" font-size="11" fill="#4d6378">${linhaConta}</text>`;
+      s += `<text x="${x}" y="${chao + 18 + linhas.length * 14}" font-size="11" fill="#97a9b8">${linhaConta}</text>`;
     });
     return s + '</svg>';
   }

@@ -1,22 +1,22 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 24,
+  "homologacao": 25,
   "obra": 1,
-  "fila": 0,
-  "escopo": 5
+  "fila": 7,
+  "escopo": 1
  },
  "agora": [
   {
    "issues": [
-    50
+    56
    ],
-   "titulo": "Departamento e Indicadores",
+   "titulo": "Prazo e comentários no projeto",
    "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 3,
-   "desde": "2026-12-11T23:33:45.913Z",
-   "aguardando": true
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-12T16:03:58.229Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -235,17 +235,15 @@
   {
    "id": "io",
    "nome": "Inteligência Operacional",
-   "descricao": "Processos e suporte: pessoas, projetos, plano de ação, reuniões e indicadores.",
+   "descricao": "Processos e suporte: metas do ano, pessoas, projetos, plano de ação, reuniões e indicadores.",
    "modulos": [
     {
      "titulo": "Departamento e Indicadores",
      "issues": [
       50
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 3,
-     "desde": "2026-12-11T23:33:45.913Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T16:03:59.118Z"
     },
     {
      "titulo": "Projetos, com o mesmo módulo Inovação",
@@ -254,32 +252,70 @@
      "entregueEm": "2026-12-05T00:01:39.598Z"
     },
     {
+     "titulo": "Prazo e comentários no projeto",
+     "issues": [
+      56
+     ],
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-12T16:03:58.229Z"
+    },
+    {
      "titulo": "Pessoas, com 9 Box",
      "issues": [
       51
      ],
-     "status": "escopo"
+     "status": "fila",
+     "ordem": 14
     },
     {
-     "titulo": "Plano de ação em kanban",
+     "titulo": "Plano de ação em kanban, com colunas editáveis",
      "issues": [
       53
      ],
-     "status": "escopo"
+     "status": "fila",
+     "ordem": 15
     },
     {
      "titulo": "Reuniões com calendário e recorrência",
      "issues": [
       54
      ],
-     "status": "escopo"
+     "status": "fila",
+     "ordem": 15
     },
     {
      "titulo": "Plano de ação gerado da transcrição da reunião",
      "issues": [
       55
      ],
-     "status": "escopo"
+     "status": "fila",
+     "ordem": 16
+    },
+    {
+     "titulo": "Metas do ano, a primeira tela do painel",
+     "issues": [
+      57
+     ],
+     "status": "fila",
+     "ordem": 17
+    },
+    {
+     "titulo": "Projetos e ações ligados a uma meta",
+     "issues": [
+      58
+     ],
+     "status": "fila",
+     "ordem": 18
+    },
+    {
+     "titulo": "Semáforo das metas e aviso de meta atrasada",
+     "issues": [
+      59
+     ],
+     "status": "fila",
+     "ordem": 19
     }
    ],
    "semItens": false
@@ -299,8 +335,91 @@
    "semItens": true
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "itens": [
+    {
+     "issues": [
+      51
+     ],
+     "titulo": "Pessoas, com 9 Box",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      53
+     ],
+     "titulo": "Plano de ação em kanban, com colunas editáveis",
+     "departamento": "Inteligência Operacional"
+    },
+    {
+     "issues": [
+      54
+     ],
+     "titulo": "Reuniões com calendário e recorrência",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      55
+     ],
+     "titulo": "Plano de ação gerado da transcrição da reunião",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      57
+     ],
+     "titulo": "Metas do ano, a primeira tela do painel",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      58
+     ],
+     "titulo": "Projetos e ações ligados a uma meta",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      59
+     ],
+     "titulo": "Semáforo das metas e aviso de meta atrasada",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  }
+ ],
  "entregues": [
+  {
+   "issues": [
+    50
+   ],
+   "titulo": "Departamento e Indicadores",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-12T16:03:59.118Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     45
@@ -482,6 +601,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T15:48:20Z",
- "mudouEm": "2026-12-12T15:48:20Z"
+ "geradoEm": "2026-12-12T16:06:22Z",
+ "mudouEm": "2026-12-12T16:06:22Z"
 }
