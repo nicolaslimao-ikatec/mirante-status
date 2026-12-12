@@ -13,7 +13,7 @@
    ],
    "titulo": "Prazo e comentários no projeto",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 1,
    "desde": "2026-12-12T16:03:58.229Z",
    "aguardando": false
@@ -257,7 +257,7 @@
       56
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 1,
      "desde": "2026-12-12T16:03:58.229Z"
     },
@@ -601,6 +601,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T16:08:31Z",
- "mudouEm": "2026-12-12T16:08:31Z"
+ "geradoEm": "2026-12-12T16:39:03Z",
+ "mudouEm": "2026-12-12T16:39:03Z"
 }
