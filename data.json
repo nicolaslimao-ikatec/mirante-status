@@ -3,8 +3,8 @@
   "no_ar": 0,
   "homologacao": 27,
   "obra": 3,
-  "fila": 3,
-  "escopo": 1
+  "fila": 0,
+  "escopo": 4
  },
  "agora": [
   {
@@ -25,7 +25,7 @@
    "titulo": "Reuniões com calendário e recorrência",
    "departamento": "Inteligência Operacional",
    "etapa": "codigo",
-   "rodada": 1,
+   "rodada": 2,
    "desde": "2026-12-12T18:35:48.437Z",
    "aguardando": false
   },
@@ -306,7 +306,7 @@
      ],
      "status": "obra",
      "etapa": "codigo",
-     "rodada": 1,
+     "rodada": 2,
      "desde": "2026-12-12T18:35:48.437Z"
     },
     {
@@ -314,8 +314,7 @@
      "issues": [
       55
      ],
-     "status": "fila",
-     "ordem": 15
+     "status": "escopo"
     },
     {
      "titulo": "Metas do ano, a primeira tela do painel",
@@ -332,16 +331,14 @@
      "issues": [
       58
      ],
-     "status": "fila",
-     "ordem": 16
+     "status": "escopo"
     },
     {
      "titulo": "Semáforo das metas e aviso de meta atrasada",
      "issues": [
       59
      ],
-     "status": "fila",
-     "ordem": 17
+     "status": "escopo"
     }
    ],
    "semItens": false
@@ -361,41 +358,7 @@
    "semItens": true
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      55
-     ],
-     "titulo": "Plano de ação gerado da transcrição da reunião",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
-      58
-     ],
-     "titulo": "Projetos e ações ligados a uma meta",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
-      59
-     ],
-     "titulo": "Semáforo das metas e aviso de meta atrasada",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
   {
    "issues": [
@@ -605,6 +568,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T19:11:50Z",
- "mudouEm": "2026-12-12T19:11:50Z"
+ "geradoEm": "2026-12-12T19:22:07Z",
+ "mudouEm": "2026-12-12T19:22:07Z"
 }
