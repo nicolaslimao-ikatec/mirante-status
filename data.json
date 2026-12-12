@@ -1,8 +1,8 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 23,
-  "obra": 2,
+  "homologacao": 24,
+  "obra": 1,
   "fila": 0,
   "escopo": 5
  },
@@ -17,17 +17,6 @@
    "rodada": 3,
    "desde": "2026-12-11T23:33:45.913Z",
    "aguardando": false
-  },
-  {
-   "issues": [
-    45
-   ],
-   "titulo": "Tipos de demanda cadastrados pelo departamento",
-   "departamento": "Base do Mirante",
-   "etapa": "homologacao",
-   "rodada": 2,
-   "desde": "2026-12-12T04:03:54.257Z",
-   "aguardando": true
   }
  ],
  "departamentos": [
@@ -125,10 +114,8 @@
      "issues": [
       45
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 2,
-     "desde": "2026-12-12T04:03:54.257Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T06:00:54.659Z"
     }
    ],
    "semItens": false
@@ -316,6 +303,15 @@
  "entregues": [
   {
    "issues": [
+    45
+   ],
+   "titulo": "Tipos de demanda cadastrados pelo departamento",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-12T06:00:54.659Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
     46
    ],
    "titulo": "Campos do card configuráveis por departamento",
@@ -486,6 +482,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T05:52:12Z",
- "mudouEm": "2026-12-12T05:52:12Z"
+ "geradoEm": "2026-12-12T06:02:23Z",
+ "mudouEm": "2026-12-12T06:02:23Z"
 }
