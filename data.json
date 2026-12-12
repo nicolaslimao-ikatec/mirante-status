@@ -35,10 +35,10 @@
    ],
    "titulo": "Metas do ano, a primeira tela do painel",
    "departamento": "Inteligência Operacional",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 5,
    "desde": "2026-12-12T18:35:51.301Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -322,7 +322,7 @@
       57
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 5,
      "desde": "2026-12-12T18:35:51.301Z"
     },
@@ -568,6 +568,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T21:39:54Z",
- "mudouEm": "2026-12-12T21:39:54Z"
+ "geradoEm": "2026-12-12T21:50:07Z",
+ "mudouEm": "2026-12-12T21:50:07Z"
 }
