@@ -13,8 +13,8 @@
    ],
    "titulo": "Departamento e Indicadores",
    "departamento": "Inteligência Operacional",
-   "etapa": "revisao",
-   "rodada": 2,
+   "etapa": "codigo",
+   "rodada": 3,
    "desde": "2026-12-11T23:33:45.913Z",
    "aguardando": false
   }
@@ -243,8 +243,8 @@
       50
      ],
      "status": "obra",
-     "etapa": "revisao",
-     "rodada": 2,
+     "etapa": "codigo",
+     "rodada": 3,
      "desde": "2026-12-11T23:33:45.913Z"
     },
     {
@@ -529,6 +529,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T00:26:34Z",
- "mudouEm": "2026-12-12T00:26:34Z"
+ "geradoEm": "2026-12-12T00:31:41Z",
+ "mudouEm": "2026-12-12T00:31:41Z"
 }
