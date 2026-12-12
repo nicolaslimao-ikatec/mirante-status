@@ -24,7 +24,7 @@
    ],
    "titulo": "Reuniões com calendário e recorrência",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 2,
    "desde": "2026-12-12T18:35:48.437Z",
    "aguardando": false
@@ -35,8 +35,8 @@
    ],
    "titulo": "Metas do ano, a primeira tela do painel",
    "departamento": "Inteligência Operacional",
-   "etapa": "revisao",
-   "rodada": 2,
+   "etapa": "codigo",
+   "rodada": 3,
    "desde": "2026-12-12T18:35:51.301Z",
    "aguardando": false
   }
@@ -305,7 +305,7 @@
       54
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 2,
      "desde": "2026-12-12T18:35:48.437Z"
     },
@@ -322,8 +322,8 @@
       57
      ],
      "status": "obra",
-     "etapa": "revisao",
-     "rodada": 2,
+     "etapa": "codigo",
+     "rodada": 3,
      "desde": "2026-12-12T18:35:51.301Z"
     },
     {
@@ -568,6 +568,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T19:32:19Z",
- "mudouEm": "2026-12-12T19:32:19Z"
+ "geradoEm": "2026-12-12T19:37:25Z",
+ "mudouEm": "2026-12-12T19:37:25Z"
 }
