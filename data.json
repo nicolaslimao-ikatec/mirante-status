@@ -35,7 +35,7 @@
    ],
    "titulo": "Painel aberto ao grupo, só para leitura",
    "departamento": "Altyn Labs",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 2,
    "desde": "2026-12-12T02:17:24.228Z",
    "aguardando": false
@@ -246,7 +246,7 @@
       47
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 2,
      "desde": "2026-12-12T02:17:24.228Z"
     },
@@ -493,6 +493,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T02:54:09Z",
- "mudouEm": "2026-12-12T02:54:09Z"
+ "geradoEm": "2026-12-12T03:04:20Z",
+ "mudouEm": "2026-12-12T03:04:20Z"
 }
