@@ -36,7 +36,7 @@
    "titulo": "Metas do ano, a primeira tela do painel",
    "departamento": "Inteligência Operacional",
    "etapa": "codigo",
-   "rodada": 4,
+   "rodada": 5,
    "desde": "2026-12-12T18:35:51.301Z",
    "aguardando": false
   }
@@ -323,7 +323,7 @@
      ],
      "status": "obra",
      "etapa": "codigo",
-     "rodada": 4,
+     "rodada": 5,
      "desde": "2026-12-12T18:35:51.301Z"
     },
     {
@@ -568,6 +568,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T20:53:52Z",
- "mudouEm": "2026-12-12T20:53:52Z"
+ "geradoEm": "2026-12-12T20:58:59Z",
+ "mudouEm": "2026-12-12T20:58:59Z"
 }
