@@ -1,8 +1,8 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 27,
-  "obra": 3,
+  "homologacao": 28,
+  "obra": 2,
   "fila": 0,
   "escopo": 4
  },
@@ -28,17 +28,6 @@
    "rodada": 6,
    "desde": "2026-12-12T18:35:48.437Z",
    "aguardando": false
-  },
-  {
-   "issues": [
-    57
-   ],
-   "titulo": "Metas do ano, a primeira tela do painel",
-   "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 5,
-   "desde": "2026-12-12T18:35:51.301Z",
-   "aguardando": true
   }
  ],
  "departamentos": [
@@ -321,10 +310,8 @@
      "issues": [
       57
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 5,
-     "desde": "2026-12-12T18:35:51.301Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T22:00:00.464Z"
     },
     {
      "titulo": "Projetos e ações ligados a uma meta",
@@ -360,6 +347,15 @@
  ],
  "proximos": [],
  "entregues": [
+  {
+   "issues": [
+    57
+   ],
+   "titulo": "Metas do ano, a primeira tela do painel",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-12T22:00:00.464Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     51
@@ -568,6 +564,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T21:50:07Z",
- "mudouEm": "2026-12-12T21:50:07Z"
+ "geradoEm": "2026-12-12T22:00:21Z",
+ "mudouEm": "2026-12-12T22:00:21Z"
 }
