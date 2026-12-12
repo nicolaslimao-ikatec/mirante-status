@@ -2,8 +2,8 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 22,
-  "obra": 2,
-  "fila": 1,
+  "obra": 3,
+  "fila": 0,
   "escopo": 5
  },
  "agora": [
@@ -28,6 +28,17 @@
    "rodada": 2,
    "desde": "2026-12-12T02:17:22.361Z",
    "aguardando": true
+  },
+  {
+   "issues": [
+    45
+   ],
+   "titulo": "Tipos de demanda cadastrados pelo departamento",
+   "departamento": "Base do Mirante",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-12T04:03:54.257Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -127,8 +138,10 @@
      "issues": [
       45
      ],
-     "status": "fila",
-     "ordem": 12
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-12T04:03:54.257Z"
     }
    ],
    "semItens": false
@@ -312,19 +325,7 @@
    "semItens": true
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      45
-     ],
-     "titulo": "Tipos de demanda cadastrados pelo departamento",
-     "departamento": "Base do Mirante"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
   {
    "issues": [
@@ -489,6 +490,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T03:55:22Z",
- "mudouEm": "2026-12-12T03:55:22Z"
+ "geradoEm": "2026-12-12T04:05:32Z",
+ "mudouEm": "2026-12-12T04:05:32Z"
 }
