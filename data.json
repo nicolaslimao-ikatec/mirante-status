@@ -1,30 +1,19 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 26,
-  "obra": 4,
+  "homologacao": 27,
+  "obra": 3,
   "fila": 3,
   "escopo": 1
  },
  "agora": [
   {
    "issues": [
-    51
-   ],
-   "titulo": "Pessoas, com 9 Box",
-   "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 2,
-   "desde": "2026-12-12T16:56:10.097Z",
-   "aguardando": true
-  },
-  {
-   "issues": [
     53
    ],
    "titulo": "Plano de ação em kanban, com colunas editáveis",
    "departamento": "Inteligência Operacional",
-   "etapa": "preparo",
+   "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-12T18:35:46.406Z",
    "aguardando": false
@@ -35,7 +24,7 @@
    ],
    "titulo": "Reuniões com calendário e recorrência",
    "departamento": "Inteligência Operacional",
-   "etapa": "preparo",
+   "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-12T18:35:48.437Z",
    "aguardando": false
@@ -46,7 +35,7 @@
    ],
    "titulo": "Metas do ano, a primeira tela do painel",
    "departamento": "Inteligência Operacional",
-   "etapa": "preparo",
+   "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-12T18:35:51.301Z",
    "aguardando": false
@@ -297,10 +286,8 @@
      "issues": [
       51
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 2,
-     "desde": "2026-12-12T16:56:10.097Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T18:39:05.358Z"
     },
     {
      "titulo": "Plano de ação em kanban, com colunas editáveis",
@@ -308,7 +295,7 @@
       53
      ],
      "status": "obra",
-     "etapa": "preparo",
+     "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-12T18:35:46.406Z"
     },
@@ -318,7 +305,7 @@
       54
      ],
      "status": "obra",
-     "etapa": "preparo",
+     "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-12T18:35:48.437Z"
     },
@@ -336,7 +323,7 @@
       57
      ],
      "status": "obra",
-     "etapa": "preparo",
+     "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-12T18:35:51.301Z"
     },
@@ -410,6 +397,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    51
+   ],
+   "titulo": "Pessoas, com 9 Box",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-12T18:39:05.358Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     56
@@ -609,6 +605,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T18:36:13Z",
- "mudouEm": "2026-12-12T18:36:13Z"
+ "geradoEm": "2026-12-12T18:41:19Z",
+ "mudouEm": "2026-12-12T18:41:19Z"
 }
