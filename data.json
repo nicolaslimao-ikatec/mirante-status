@@ -524,25 +524,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-06T22:25:51.071Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [],
-   "titulo": "Inovação: portfólio de projetos e plano de ação",
-   "departamento": "Altyn Labs",
-   "quando": "2026-12-05T00:01:39.598Z",
-   "status": "homologacao"
-  },
-  {
-   "issues": [],
-   "titulo": "Projetos, com o mesmo módulo Inovação",
-   "departamento": "Inteligência Operacional",
-   "quando": "2026-12-05T00:01:39.598Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-11T23:50:47Z",
- "mudouEm": "2026-12-11T23:50:47Z"
+ "geradoEm": "2026-12-12T00:06:05Z",
+ "mudouEm": "2026-12-12T00:06:05Z"
 }
