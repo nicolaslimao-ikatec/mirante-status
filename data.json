@@ -2,8 +2,8 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 26,
-  "obra": 1,
-  "fila": 6,
+  "obra": 4,
+  "fila": 3,
   "escopo": 1
  },
  "agora": [
@@ -17,6 +17,39 @@
    "rodada": 2,
    "desde": "2026-12-12T16:56:10.097Z",
    "aguardando": true
+  },
+  {
+   "issues": [
+    53
+   ],
+   "titulo": "Plano de ação em kanban, com colunas editáveis",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-12T18:35:46.406Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    54
+   ],
+   "titulo": "Reuniões com calendário e recorrência",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-12T18:35:48.437Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    57
+   ],
+   "titulo": "Metas do ano, a primeira tela do painel",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-12T18:35:51.301Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -274,16 +307,20 @@
      "issues": [
       53
      ],
-     "status": "fila",
-     "ordem": 14
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-12T18:35:46.406Z"
     },
     {
      "titulo": "Reuniões com calendário e recorrência",
      "issues": [
       54
      ],
-     "status": "fila",
-     "ordem": 14
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-12T18:35:48.437Z"
     },
     {
      "titulo": "Plano de ação gerado da transcrição da reunião",
@@ -298,8 +335,10 @@
      "issues": [
       57
      ],
-     "status": "fila",
-     "ordem": 14
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-12T18:35:51.301Z"
     },
     {
      "titulo": "Projetos e ações ligados a uma meta",
@@ -336,31 +375,6 @@
   }
  ],
  "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      53
-     ],
-     "titulo": "Plano de ação em kanban, com colunas editáveis",
-     "departamento": "Inteligência Operacional"
-    },
-    {
-     "issues": [
-      54
-     ],
-     "titulo": "Reuniões com calendário e recorrência",
-     "departamento": "Inteligência Operacional"
-    },
-    {
-     "issues": [
-      57
-     ],
-     "titulo": "Metas do ano, a primeira tela do painel",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
   {
    "itens": [
     {
@@ -595,6 +609,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T18:31:06Z",
- "mudouEm": "2026-12-12T18:31:06Z"
+ "geradoEm": "2026-12-12T18:36:13Z",
+ "mudouEm": "2026-12-12T18:36:13Z"
 }
