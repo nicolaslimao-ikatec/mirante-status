@@ -2,8 +2,8 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 25,
-  "obra": 1,
-  "fila": 7,
+  "obra": 2,
+  "fila": 6,
   "escopo": 1
  },
  "agora": [
@@ -16,6 +16,17 @@
    "etapa": "testes",
    "rodada": 1,
    "desde": "2026-12-12T16:03:58.229Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    51
+   ],
+   "titulo": "Pessoas, com 9 Box",
+   "departamento": "Inteligência Operacional",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-12T16:56:10.097Z",
    "aguardando": false
   }
  ],
@@ -266,8 +277,10 @@
      "issues": [
       51
      ],
-     "status": "fila",
-     "ordem": 14
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-12T16:56:10.097Z"
     },
     {
      "titulo": "Plano de ação em kanban, com colunas editáveis",
@@ -275,7 +288,7 @@
       53
      ],
      "status": "fila",
-     "ordem": 15
+     "ordem": 14
     },
     {
      "titulo": "Reuniões com calendário e recorrência",
@@ -283,7 +296,7 @@
       54
      ],
      "status": "fila",
-     "ordem": 15
+     "ordem": 14
     },
     {
      "titulo": "Plano de ação gerado da transcrição da reunião",
@@ -291,7 +304,7 @@
       55
      ],
      "status": "fila",
-     "ordem": 16
+     "ordem": 15
     },
     {
      "titulo": "Metas do ano, a primeira tela do painel",
@@ -299,7 +312,7 @@
       57
      ],
      "status": "fila",
-     "ordem": 17
+     "ordem": 14
     },
     {
      "titulo": "Projetos e ações ligados a uma meta",
@@ -307,7 +320,7 @@
       58
      ],
      "status": "fila",
-     "ordem": 18
+     "ordem": 16
     },
     {
      "titulo": "Semáforo das metas e aviso de meta atrasada",
@@ -315,7 +328,7 @@
       59
      ],
      "status": "fila",
-     "ordem": 19
+     "ordem": 17
     }
    ],
    "semItens": false
@@ -340,17 +353,6 @@
    "itens": [
     {
      "issues": [
-      51
-     ],
-     "titulo": "Pessoas, com 9 Box",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
       53
      ],
      "titulo": "Plano de ação em kanban, com colunas editáveis",
@@ -362,6 +364,13 @@
      ],
      "titulo": "Reuniões com calendário e recorrência",
      "departamento": "Inteligência Operacional"
+    },
+    {
+     "issues": [
+      57
+     ],
+     "titulo": "Metas do ano, a primeira tela do painel",
+     "departamento": "Inteligência Operacional"
     }
    ]
   },
@@ -372,17 +381,6 @@
       55
      ],
      "titulo": "Plano de ação gerado da transcrição da reunião",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
-      57
-     ],
-     "titulo": "Metas do ano, a primeira tela do painel",
      "departamento": "Inteligência Operacional"
     }
    ]
@@ -601,6 +599,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T16:44:10Z",
- "mudouEm": "2026-12-12T16:44:10Z"
+ "geradoEm": "2026-12-12T16:59:26Z",
+ "mudouEm": "2026-12-12T16:59:26Z"
 }
