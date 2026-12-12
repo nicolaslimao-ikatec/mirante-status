@@ -13,7 +13,7 @@
    ],
    "titulo": "Pessoas, com 9 Box",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 2,
    "desde": "2026-12-12T16:56:10.097Z",
    "aguardando": false
@@ -265,7 +265,7 @@
       51
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 2,
      "desde": "2026-12-12T16:56:10.097Z"
     },
@@ -595,6 +595,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T17:35:08Z",
- "mudouEm": "2026-12-12T17:35:08Z"
+ "geradoEm": "2026-12-12T17:55:27Z",
+ "mudouEm": "2026-12-12T17:55:27Z"
 }
