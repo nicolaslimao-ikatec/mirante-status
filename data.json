@@ -24,7 +24,7 @@
    ],
    "titulo": "Campos do card configuráveis por departamento",
    "departamento": "Base do Mirante",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 1,
    "desde": "2026-12-12T02:17:22.361Z",
    "aguardando": false
@@ -35,8 +35,8 @@
    ],
    "titulo": "Painel aberto ao grupo, só para leitura",
    "departamento": "Altyn Labs",
-   "etapa": "revisao",
-   "rodada": 1,
+   "etapa": "codigo",
+   "rodada": 2,
    "desde": "2026-12-12T02:17:24.228Z",
    "aguardando": false
   }
@@ -129,7 +129,7 @@
       46
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 1,
      "desde": "2026-12-12T02:17:22.361Z"
     },
@@ -246,8 +246,8 @@
       47
      ],
      "status": "obra",
-     "etapa": "revisao",
-     "rodada": 1,
+     "etapa": "codigo",
+     "rodada": 2,
      "desde": "2026-12-12T02:17:24.228Z"
     },
     {
@@ -493,6 +493,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T02:43:55Z",
- "mudouEm": "2026-12-12T02:43:55Z"
+ "geradoEm": "2026-12-12T02:49:02Z",
+ "mudouEm": "2026-12-12T02:49:02Z"
 }
