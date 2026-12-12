@@ -27,7 +27,7 @@
    "etapa": "homologacao",
    "rodada": 2,
    "desde": "2026-12-12T02:17:22.361Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -489,6 +489,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T03:50:16Z",
- "mudouEm": "2026-12-12T03:50:16Z"
+ "geradoEm": "2026-12-12T03:55:22Z",
+ "mudouEm": "2026-12-12T03:55:22Z"
 }
