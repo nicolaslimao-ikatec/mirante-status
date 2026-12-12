@@ -24,7 +24,7 @@
    ],
    "titulo": "Campos do card configuráveis por departamento",
    "departamento": "Base do Mirante",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 2,
    "desde": "2026-12-12T02:17:22.361Z",
    "aguardando": false
@@ -129,7 +129,7 @@
       46
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 2,
      "desde": "2026-12-12T02:17:22.361Z"
     },
@@ -493,6 +493,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T03:04:20Z",
- "mudouEm": "2026-12-12T03:04:20Z"
+ "geradoEm": "2026-12-12T03:09:27Z",
+ "mudouEm": "2026-12-12T03:09:27Z"
 }
