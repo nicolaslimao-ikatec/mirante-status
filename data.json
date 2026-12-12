@@ -14,7 +14,7 @@
    "titulo": "Departamento e Indicadores",
    "departamento": "Inteligência Operacional",
    "etapa": "codigo",
-   "rodada": 1,
+   "rodada": 2,
    "desde": "2026-12-11T23:33:45.913Z",
    "aguardando": false
   }
@@ -244,7 +244,7 @@
      ],
      "status": "obra",
      "etapa": "codigo",
-     "rodada": 1,
+     "rodada": 2,
      "desde": "2026-12-11T23:33:45.913Z"
     },
     {
@@ -529,6 +529,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T00:06:05Z",
- "mudouEm": "2026-12-12T00:06:05Z"
+ "geradoEm": "2026-12-12T00:11:14Z",
+ "mudouEm": "2026-12-12T00:11:14Z"
 }
