@@ -24,7 +24,7 @@
    ],
    "titulo": "Reuniões com calendário e recorrência",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 4,
    "desde": "2026-12-12T18:35:48.437Z",
    "aguardando": false
@@ -305,7 +305,7 @@
       54
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 4,
      "desde": "2026-12-12T18:35:48.437Z"
     },
@@ -568,6 +568,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-12T20:48:43Z",
- "mudouEm": "2026-12-12T20:48:43Z"
+ "geradoEm": "2026-12-12T20:53:52Z",
+ "mudouEm": "2026-12-12T20:53:52Z"
 }
