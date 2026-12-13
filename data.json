@@ -2,9 +2,9 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 30,
-  "obra": 1,
-  "fila": 0,
-  "escopo": 5
+  "obra": 3,
+  "fila": 2,
+  "escopo": 1
  },
  "agora": [
   {
@@ -16,6 +16,28 @@
    "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-13T17:13:37.192Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    55
+   ],
+   "titulo": "Plano de ação gerado da transcrição da reunião",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-13T17:24:49.603Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    61
+   ],
+   "titulo": "Pessoas da empresa numa tela só, e conta criada no primeiro login com a Microsoft",
+   "departamento": "Base do Mirante",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-13T17:24:52.302Z",
    "aguardando": false
   }
  ],
@@ -122,7 +144,10 @@
      "issues": [
       61
      ],
-     "status": "escopo"
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-13T17:24:52.302Z"
     }
    ],
    "semItens": false
@@ -305,7 +330,10 @@
      "issues": [
       55
      ],
-     "status": "escopo"
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-13T17:24:49.603Z"
     },
     {
      "titulo": "Metas do ano, a primeira tela do painel",
@@ -320,14 +348,16 @@
      "issues": [
       58
      ],
-     "status": "escopo"
+     "status": "fila",
+     "ordem": 16
     },
     {
      "titulo": "Semáforo das metas e aviso de meta atrasada",
      "issues": [
       59
      ],
-     "status": "escopo"
+     "status": "fila",
+     "ordem": 17
     }
    ],
    "semItens": false
@@ -347,7 +377,30 @@
    "semItens": true
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "itens": [
+    {
+     "issues": [
+      58
+     ],
+     "titulo": "Projetos e ações ligados a uma meta",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      59
+     ],
+     "titulo": "Semáforo das metas e aviso de meta atrasada",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  }
+ ],
  "entregues": [
   {
    "issues": [
@@ -584,6 +637,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T17:23:37Z",
- "mudouEm": "2026-12-13T17:23:37Z"
+ "geradoEm": "2026-12-13T17:28:44Z",
+ "mudouEm": "2026-12-13T17:28:44Z"
 }
