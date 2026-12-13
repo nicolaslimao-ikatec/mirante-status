@@ -1,23 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 31,
-  "obra": 2,
+  "homologacao": 32,
+  "obra": 1,
   "fila": 3,
   "escopo": 1
  },
  "agora": [
-  {
-   "issues": [
-    55
-   ],
-   "titulo": "Plano de ação gerado da transcrição da reunião",
-   "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
-   "rodada": 2,
-   "desde": "2026-12-13T17:24:49.603Z",
-   "aguardando": false
-  },
   {
    "issues": [
     61
@@ -325,10 +314,8 @@
      "issues": [
       55
      ],
-     "status": "obra",
-     "etapa": "codigo",
-     "rodada": 2,
-     "desde": "2026-12-13T17:24:49.603Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T20:21:04.451Z"
     },
     {
      "titulo": "Metas do ano, a primeira tela do painel",
@@ -404,6 +391,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    55
+   ],
+   "titulo": "Plano de ação gerado da transcrição da reunião",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-13T20:21:04.451Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     60
@@ -648,6 +644,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T20:17:16Z",
- "mudouEm": "2026-12-13T20:17:16Z"
+ "geradoEm": "2026-12-13T20:22:24Z",
+ "mudouEm": "2026-12-13T20:22:24Z"
 }
