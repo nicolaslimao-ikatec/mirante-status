@@ -1,24 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 29,
-  "obra": 1,
+  "homologacao": 30,
+  "obra": 0,
   "fila": 1,
   "escopo": 4
  },
- "agora": [
-  {
-   "issues": [
-    53
-   ],
-   "titulo": "Plano de ação em kanban, com colunas editáveis",
-   "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 4,
-   "desde": "2026-12-12T18:35:46.406Z",
-   "aguardando": true
-  }
- ],
+ "agora": [],
  "departamentos": [
   {
    "id": "base",
@@ -280,10 +268,8 @@
      "issues": [
       53
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 4,
-     "desde": "2026-12-12T18:35:46.406Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T17:12:52.842Z"
     },
     {
      "titulo": "Reuniões com calendário e recorrência",
@@ -354,6 +340,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    53
+   ],
+   "titulo": "Plano de ação em kanban, com colunas editáveis",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-13T17:12:52.842Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     54
@@ -580,6 +575,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T16:58:08Z",
- "mudouEm": "2026-12-13T16:58:08Z"
+ "geradoEm": "2026-12-13T17:13:23Z",
+ "mudouEm": "2026-12-13T17:13:23Z"
 }
