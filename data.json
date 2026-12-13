@@ -3,7 +3,7 @@
   "no_ar": 0,
   "homologacao": 30,
   "obra": 3,
-  "fila": 2,
+  "fila": 3,
   "escopo": 1
  },
  "agora": [
@@ -16,7 +16,7 @@
    "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-13T17:13:37.192Z",
-   "aguardando": false
+   "aguardando": true
   },
   {
    "issues": [
@@ -148,6 +148,14 @@
      "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-13T17:24:52.302Z"
+    },
+    {
+     "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
+     "issues": [
+      62
+     ],
+     "status": "fila",
+     "ordem": 16
     }
    ],
    "semItens": false
@@ -386,6 +394,13 @@
      ],
      "titulo": "Projetos e ações ligados a uma meta",
      "departamento": "Inteligência Operacional"
+    },
+    {
+     "issues": [
+      62
+     ],
+     "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
+     "departamento": "Base do Mirante"
     }
    ]
   },
@@ -637,6 +652,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T18:19:49Z",
- "mudouEm": "2026-12-13T18:19:49Z"
+ "geradoEm": "2026-12-13T18:24:57Z",
+ "mudouEm": "2026-12-13T18:24:57Z"
 }
