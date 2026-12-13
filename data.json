@@ -1,23 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 33,
-  "obra": 2,
+  "homologacao": 34,
+  "obra": 1,
   "fila": 1,
   "escopo": 1
  },
  "agora": [
-  {
-   "issues": [
-    58
-   ],
-   "titulo": "Projetos e ações ligados a uma meta",
-   "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
-   "rodada": 2,
-   "desde": "2026-12-13T20:28:05.762Z",
-   "aguardando": false
-  },
   {
    "issues": [
     62
@@ -25,7 +14,7 @@
    "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
    "departamento": "Base do Mirante",
    "etapa": "codigo",
-   "rodada": 3,
+   "rodada": 4,
    "desde": "2026-12-13T21:06:26.203Z",
    "aguardando": false
   }
@@ -143,7 +132,7 @@
      ],
      "status": "obra",
      "etapa": "codigo",
-     "rodada": 3,
+     "rodada": 4,
      "desde": "2026-12-13T21:06:26.203Z"
     }
    ],
@@ -341,10 +330,8 @@
      "issues": [
       58
      ],
-     "status": "obra",
-     "etapa": "codigo",
-     "rodada": 2,
-     "desde": "2026-12-13T20:28:05.762Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T22:45:47.791Z"
     },
     {
      "titulo": "Semáforo das metas e aviso de meta atrasada",
@@ -386,6 +373,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    58
+   ],
+   "titulo": "Projetos e ações ligados a uma meta",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-13T22:45:47.791Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     61
@@ -641,6 +637,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T22:40:23Z",
- "mudouEm": "2026-12-13T22:40:23Z"
+ "geradoEm": "2026-12-13T22:50:35Z",
+ "mudouEm": "2026-12-13T22:50:35Z"
 }
