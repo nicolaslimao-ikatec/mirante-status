@@ -2,11 +2,23 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 30,
-  "obra": 0,
-  "fila": 1,
+  "obra": 1,
+  "fila": 0,
   "escopo": 4
  },
- "agora": [],
+ "agora": [
+  {
+   "issues": [
+    60
+   ],
+   "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
+   "departamento": "Altyn Labs",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-13T17:13:37.192Z",
+   "aguardando": false
+  }
+ ],
  "departamentos": [
   {
    "id": "base",
@@ -217,8 +229,10 @@
      "issues": [
       60
      ],
-     "status": "fila",
-     "ordem": 15
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-13T17:13:37.192Z"
     },
     {
      "titulo": "Formação, Notícias e Cursos",
@@ -326,19 +340,7 @@
    "semItens": true
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      60
-     ],
-     "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
-     "departamento": "Altyn Labs"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
   {
    "issues": [
@@ -575,6 +577,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T17:13:23Z",
- "mudouEm": "2026-12-13T17:13:23Z"
+ "geradoEm": "2026-12-13T17:18:30Z",
+ "mudouEm": "2026-12-13T17:18:30Z"
 }
