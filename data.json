@@ -636,18 +636,11 @@
    "departamento": "Marketing",
    "quando": "2026-12-07T11:54:26.807Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [],
-   "titulo": "Tela inicial de cada área",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-06T22:25:51.071Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T22:25:02Z",
- "mudouEm": "2026-12-13T22:25:02Z"
+ "geradoEm": "2026-12-13T22:30:08Z",
+ "mudouEm": "2026-12-13T22:30:08Z"
 }
