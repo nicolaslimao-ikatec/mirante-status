@@ -3,8 +3,8 @@
   "no_ar": 0,
   "homologacao": 29,
   "obra": 1,
-  "fila": 0,
-  "escopo": 5
+  "fila": 1,
+  "escopo": 4
  },
  "agora": [
   {
@@ -13,7 +13,7 @@
    ],
    "titulo": "Plano de ação em kanban, com colunas editáveis",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 4,
    "desde": "2026-12-12T18:35:46.406Z",
    "aguardando": false
@@ -225,11 +225,12 @@
      "entregueEm": "2026-12-12T03:41:55.466Z"
     },
     {
-     "titulo": "Portfólio de iniciativas importado por planilha",
+     "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
      "issues": [
       60
      ],
-     "status": "escopo"
+     "status": "fila",
+     "ordem": 15
     },
     {
      "titulo": "Formação, Notícias e Cursos",
@@ -280,7 +281,7 @@
       53
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 4,
      "desde": "2026-12-12T18:35:46.406Z"
     },
@@ -339,7 +340,19 @@
    "semItens": true
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "itens": [
+    {
+     "issues": [
+      60
+     ],
+     "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
+     "departamento": "Altyn Labs"
+    }
+   ]
+  }
+ ],
  "entregues": [
   {
    "issues": [
@@ -567,6 +580,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T16:17:19Z",
- "mudouEm": "2026-12-13T16:17:19Z"
+ "geradoEm": "2026-12-13T16:22:25Z",
+ "mudouEm": "2026-12-13T16:22:25Z"
 }
