@@ -13,7 +13,7 @@
    ],
    "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
    "departamento": "Altyn Labs",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-13T17:13:37.192Z",
    "aguardando": false
@@ -262,7 +262,7 @@
       60
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 1,
      "desde": "2026-12-13T17:13:37.192Z"
     },
@@ -637,6 +637,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T17:44:05Z",
- "mudouEm": "2026-12-13T17:44:05Z"
+ "geradoEm": "2026-12-13T18:19:49Z",
+ "mudouEm": "2026-12-13T18:19:49Z"
 }
