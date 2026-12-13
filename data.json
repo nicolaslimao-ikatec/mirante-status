@@ -13,10 +13,10 @@
    ],
    "titulo": "Plano de ação gerado da transcrição da reunião",
    "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
+   "etapa": "codigo",
    "rodada": 2,
    "desde": "2026-12-13T17:24:49.603Z",
-   "aguardando": true
+   "aguardando": false
   },
   {
    "issues": [
@@ -326,7 +326,7 @@
       55
      ],
      "status": "obra",
-     "etapa": "homologacao",
+     "etapa": "codigo",
      "rodada": 2,
      "desde": "2026-12-13T17:24:49.603Z"
     },
@@ -648,6 +648,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T19:56:51Z",
- "mudouEm": "2026-12-13T19:56:51Z"
+ "geradoEm": "2026-12-13T20:12:09Z",
+ "mudouEm": "2026-12-13T20:12:09Z"
 }
