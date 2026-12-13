@@ -1,8 +1,8 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 28,
-  "obra": 2,
+  "homologacao": 29,
+  "obra": 1,
   "fila": 0,
   "escopo": 4
  },
@@ -17,17 +17,6 @@
    "rodada": 4,
    "desde": "2026-12-12T18:35:46.406Z",
    "aguardando": false
-  },
-  {
-   "issues": [
-    54
-   ],
-   "titulo": "Reuniões com calendário e recorrência",
-   "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 6,
-   "desde": "2026-12-12T18:35:48.437Z",
-   "aguardando": true
   }
  ],
  "departamentos": [
@@ -293,10 +282,8 @@
      "issues": [
       54
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 6,
-     "desde": "2026-12-12T18:35:48.437Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T16:11:12.848Z"
     },
     {
      "titulo": "Plano de ação gerado da transcrição da reunião",
@@ -347,6 +334,15 @@
  ],
  "proximos": [],
  "entregues": [
+  {
+   "issues": [
+    54
+   ],
+   "titulo": "Reuniões com calendário e recorrência",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-13T16:11:12.848Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     57
@@ -564,6 +560,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T16:01:50Z",
- "mudouEm": "2026-12-13T16:01:50Z"
+ "geradoEm": "2026-12-13T16:12:10Z",
+ "mudouEm": "2026-12-13T16:12:10Z"
 }
