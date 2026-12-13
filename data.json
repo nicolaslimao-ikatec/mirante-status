@@ -1,23 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 30,
-  "obra": 3,
+  "homologacao": 31,
+  "obra": 2,
   "fila": 3,
   "escopo": 1
  },
  "agora": [
-  {
-   "issues": [
-    60
-   ],
-   "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
-   "departamento": "Altyn Labs",
-   "etapa": "homologacao",
-   "rodada": 1,
-   "desde": "2026-12-13T17:13:37.192Z",
-   "aguardando": true
-  },
   {
    "issues": [
     55
@@ -35,7 +24,7 @@
    ],
    "titulo": "Pessoas da empresa numa tela só, e conta criada no primeiro login com a Microsoft",
    "departamento": "Base do Mirante",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 1,
    "desde": "2026-12-13T17:24:52.302Z",
    "aguardando": false
@@ -145,7 +134,7 @@
       61
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 1,
      "desde": "2026-12-13T17:24:52.302Z"
     },
@@ -269,10 +258,8 @@
      "issues": [
       60
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-13T17:13:37.192Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T18:32:32.235Z"
     },
     {
      "titulo": "Formação, Notícias e Cursos",
@@ -417,6 +404,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    60
+   ],
+   "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-13T18:32:32.235Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     53
@@ -652,6 +648,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T18:24:57Z",
- "mudouEm": "2026-12-13T18:24:57Z"
+ "geradoEm": "2026-12-13T18:35:12Z",
+ "mudouEm": "2026-12-13T18:35:12Z"
 }
