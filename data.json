@@ -13,10 +13,10 @@
    ],
    "titulo": "Projetos e ações ligados a uma meta",
    "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
+   "etapa": "codigo",
    "rodada": 2,
    "desde": "2026-12-13T20:28:05.762Z",
-   "aguardando": true
+   "aguardando": false
   },
   {
    "issues": [
@@ -342,7 +342,7 @@
       58
      ],
      "status": "obra",
-     "etapa": "homologacao",
+     "etapa": "codigo",
      "rodada": 2,
      "desde": "2026-12-13T20:28:05.762Z"
     },
@@ -641,6 +641,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T22:35:15Z",
- "mudouEm": "2026-12-13T22:35:15Z"
+ "geradoEm": "2026-12-13T22:40:23Z",
+ "mudouEm": "2026-12-13T22:40:23Z"
 }
