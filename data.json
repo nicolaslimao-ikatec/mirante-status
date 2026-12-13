@@ -13,7 +13,7 @@
    ],
    "titulo": "Plano de ação em kanban, com colunas editáveis",
    "departamento": "Inteligência Operacional",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 4,
    "desde": "2026-12-12T18:35:46.406Z",
    "aguardando": false
@@ -281,7 +281,7 @@
       53
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 4,
      "desde": "2026-12-12T18:35:46.406Z"
     },
@@ -580,6 +580,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T16:27:33Z",
- "mudouEm": "2026-12-13T16:27:33Z"
+ "geradoEm": "2026-12-13T16:53:01Z",
+ "mudouEm": "2026-12-13T16:53:01Z"
 }
