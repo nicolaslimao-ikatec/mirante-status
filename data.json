@@ -13,10 +13,10 @@
    ],
    "titulo": "Pessoas da empresa numa tela só, e conta criada no primeiro login com a Microsoft",
    "departamento": "Base do Mirante",
-   "etapa": "homologacao",
+   "etapa": "codigo",
    "rodada": 2,
    "desde": "2026-12-13T17:24:52.302Z",
-   "aguardando": true
+   "aguardando": false
   },
   {
    "issues": [
@@ -134,7 +134,7 @@
       61
      ],
      "status": "obra",
-     "etapa": "homologacao",
+     "etapa": "codigo",
      "rodada": 2,
      "desde": "2026-12-13T17:24:52.302Z"
     },
@@ -650,6 +650,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T20:32:35Z",
- "mudouEm": "2026-12-13T20:32:35Z"
+ "geradoEm": "2026-12-13T20:58:04Z",
+ "mudouEm": "2026-12-13T20:58:04Z"
 }
