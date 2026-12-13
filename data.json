@@ -13,7 +13,7 @@
    ],
    "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
    "departamento": "Base do Mirante",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 6,
    "desde": "2026-12-13T21:06:26.203Z",
    "aguardando": false
@@ -131,7 +131,7 @@
       62
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 6,
      "desde": "2026-12-13T21:06:26.203Z"
     }
@@ -637,6 +637,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T23:36:19Z",
- "mudouEm": "2026-12-13T23:36:19Z"
+ "geradoEm": "2026-12-13T23:46:30Z",
+ "mudouEm": "2026-12-13T23:46:30Z"
 }
