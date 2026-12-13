@@ -13,8 +13,8 @@
    ],
    "titulo": "Plano de ação em kanban, com colunas editáveis",
    "departamento": "Inteligência Operacional",
-   "etapa": "revisao",
-   "rodada": 2,
+   "etapa": "codigo",
+   "rodada": 3,
    "desde": "2026-12-12T18:35:46.406Z",
    "aguardando": false
   },
@@ -24,10 +24,10 @@
    ],
    "titulo": "Reuniões com calendário e recorrência",
    "departamento": "Inteligência Operacional",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 6,
    "desde": "2026-12-12T18:35:48.437Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -284,8 +284,8 @@
       53
      ],
      "status": "obra",
-     "etapa": "revisao",
-     "rodada": 2,
+     "etapa": "codigo",
+     "rodada": 3,
      "desde": "2026-12-12T18:35:46.406Z"
     },
     {
@@ -294,7 +294,7 @@
       54
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 6,
      "desde": "2026-12-12T18:35:48.437Z"
     },
@@ -564,6 +564,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T15:31:16Z",
- "mudouEm": "2026-12-13T14:30:20Z"
+ "geradoEm": "2026-12-13T15:36:24Z",
+ "mudouEm": "2026-12-13T15:36:24Z"
 }
