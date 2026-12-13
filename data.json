@@ -4,7 +4,7 @@
   "homologacao": 29,
   "obra": 1,
   "fila": 0,
-  "escopo": 4
+  "escopo": 5
  },
  "agora": [
   {
@@ -223,6 +223,13 @@
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-12T03:41:55.466Z"
+    },
+    {
+     "titulo": "Portfólio de iniciativas importado por planilha",
+     "issues": [
+      60
+     ],
+     "status": "escopo"
     },
     {
      "titulo": "Formação, Notícias e Cursos",
@@ -560,6 +567,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-13T16:12:10Z",
- "mudouEm": "2026-12-13T16:12:10Z"
+ "geradoEm": "2026-12-13T16:17:19Z",
+ "mudouEm": "2026-12-13T16:17:19Z"
 }
