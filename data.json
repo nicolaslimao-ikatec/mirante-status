@@ -617,18 +617,11 @@
    "departamento": "Marketing",
    "quando": "2026-12-07T22:51:11.439Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [],
-   "titulo": "Vincular várias pessoas do grupo pelo nome",
-   "departamento": "Marketing",
-   "quando": "2026-12-07T11:54:26.807Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-14T11:43:19Z",
- "mudouEm": "2026-12-14T11:43:19Z"
+ "geradoEm": "2026-12-14T11:58:35Z",
+ "mudouEm": "2026-12-14T11:58:35Z"
 }
