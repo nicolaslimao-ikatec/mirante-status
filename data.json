@@ -2,8 +2,8 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 34,
-  "obra": 1,
-  "fila": 1,
+  "obra": 2,
+  "fila": 0,
   "escopo": 1
  },
  "agora": [
@@ -17,6 +17,17 @@
    "rodada": 8,
    "desde": "2026-12-13T21:06:26.203Z",
    "aguardando": true
+  },
+  {
+   "issues": [
+    59
+   ],
+   "titulo": "Semáforo das metas e aviso de meta atrasada",
+   "departamento": "Inteligência Operacional",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-14T01:44:21.651Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -338,8 +349,10 @@
      "issues": [
       59
      ],
-     "status": "fila",
-     "ordem": 17
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-14T01:44:21.651Z"
     }
    ],
    "semItens": false
@@ -359,19 +372,7 @@
    "semItens": true
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      59
-     ],
-     "titulo": "Semáforo das metas e aviso de meta atrasada",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
   {
    "issues": [
@@ -637,6 +638,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-14T01:38:31Z",
- "mudouEm": "2026-12-14T01:38:31Z"
+ "geradoEm": "2026-12-14T01:48:41Z",
+ "mudouEm": "2026-12-14T01:48:41Z"
 }
