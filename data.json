@@ -1,23 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 34,
-  "obra": 2,
+  "homologacao": 35,
+  "obra": 1,
   "fila": 0,
   "escopo": 1
  },
  "agora": [
-  {
-   "issues": [
-    62
-   ],
-   "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
-   "departamento": "Base do Mirante",
-   "etapa": "codigo",
-   "rodada": 8,
-   "desde": "2026-12-13T21:06:26.203Z",
-   "aguardando": false
-  },
   {
    "issues": [
     59
@@ -141,10 +130,8 @@
      "issues": [
       62
      ],
-     "status": "obra",
-     "etapa": "codigo",
-     "rodada": 8,
-     "desde": "2026-12-13T21:06:26.203Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-14T02:09:01.476Z"
     }
    ],
    "semItens": false
@@ -374,6 +361,15 @@
  ],
  "proximos": [],
  "entregues": [
+  {
+   "issues": [
+    62
+   ],
+   "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-14T02:09:01.476Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     58
@@ -638,6 +634,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-14T01:58:53Z",
- "mudouEm": "2026-12-14T01:58:53Z"
+ "geradoEm": "2026-12-14T02:14:10Z",
+ "mudouEm": "2026-12-14T02:14:10Z"
 }
