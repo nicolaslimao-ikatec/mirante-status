@@ -13,10 +13,10 @@
    ],
    "titulo": "Semáforo das metas e aviso de meta atrasada",
    "departamento": "Inteligência Operacional",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 2,
    "desde": "2026-12-14T01:44:21.651Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -337,7 +337,7 @@
       59
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 2,
      "desde": "2026-12-14T01:44:21.651Z"
     }
@@ -634,6 +634,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-14T02:49:50Z",
- "mudouEm": "2026-12-14T02:49:50Z"
+ "geradoEm": "2026-12-14T03:20:23Z",
+ "mudouEm": "2026-12-14T03:20:23Z"
 }
