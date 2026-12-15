@@ -2,11 +2,23 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 36,
-  "obra": 0,
+  "obra": 1,
   "fila": 0,
   "escopo": 1
  },
- "agora": [],
+ "agora": [
+  {
+   "issues": [
+    63
+   ],
+   "titulo": "Administrador da empresa troca o cargo de uma pessoa (correção)",
+   "departamento": "Base do Mirante",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-15T00:42:57.884Z",
+   "aguardando": false
+  }
+ ],
  "departamentos": [
   {
    "id": "base",
@@ -120,6 +132,16 @@
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-14T02:09:01.476Z"
+    },
+    {
+     "titulo": "Administrador da empresa troca o cargo de uma pessoa (correção)",
+     "issues": [
+      63
+     ],
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-15T00:42:57.884Z"
     }
    ],
    "semItens": false
@@ -615,6 +637,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-15T00:45:55Z",
- "mudouEm": "2026-12-15T00:45:55Z"
+ "geradoEm": "2026-12-15T01:01:13Z",
+ "mudouEm": "2026-12-15T01:01:13Z"
 }
