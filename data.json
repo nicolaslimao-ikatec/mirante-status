@@ -620,18 +620,11 @@
    "departamento": "Marketing",
    "quando": "2026-12-09T12:51:44.191Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [],
-   "titulo": "Arquivar treinamento",
-   "departamento": "RH",
-   "quando": "2026-12-08T15:48:34.093Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-15T15:38:52Z",
- "mudouEm": "2026-12-15T01:47:11Z"
+ "geradoEm": "2026-12-15T15:49:12Z",
+ "mudouEm": "2026-12-15T15:49:12Z"
 }
