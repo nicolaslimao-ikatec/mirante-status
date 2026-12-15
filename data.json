@@ -13,10 +13,10 @@
    ],
    "titulo": "Administrador da empresa troca o cargo de uma pessoa (correção)",
    "departamento": "Base do Mirante",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-15T00:42:57.884Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -139,7 +139,7 @@
       63
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 1,
      "desde": "2026-12-15T00:42:57.884Z"
     }
@@ -637,6 +637,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-15T01:16:30Z",
- "mudouEm": "2026-12-15T01:16:30Z"
+ "geradoEm": "2026-12-15T01:26:45Z",
+ "mudouEm": "2026-12-15T01:26:45Z"
 }
