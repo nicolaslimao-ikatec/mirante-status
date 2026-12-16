@@ -1,24 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 47,
-  "obra": 1,
+  "homologacao": 48,
+  "obra": 0,
   "fila": 3,
   "escopo": 1
  },
- "agora": [
-  {
-   "issues": [
-    86
-   ],
-   "titulo": "Avisos também por e-mail",
-   "departamento": "Base do Mirante",
-   "etapa": "homologacao",
-   "rodada": 1,
-   "desde": "2026-12-16T14:36:50.219Z",
-   "aguardando": false
-  }
- ],
+ "agora": [],
  "departamentos": [
   {
    "id": "base",
@@ -190,10 +178,7 @@
      "issues": [
       86
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-16T14:36:50.219Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
@@ -869,6 +854,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-16T15:09:29Z",
- "mudouEm": "2026-12-16T15:09:29Z"
+ "geradoEm": "2026-12-16T15:19:41Z",
+ "mudouEm": "2026-12-16T15:19:41Z"
 }
