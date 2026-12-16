@@ -1,22 +1,22 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 46,
+  "homologacao": 47,
   "obra": 1,
-  "fila": 4,
+  "fila": 3,
   "escopo": 1
  },
  "agora": [
   {
    "issues": [
-    84
+    86
    ],
-   "titulo": "Quiz ao vivo no telão, com a turma respondendo pelo celular",
-   "departamento": "RH",
-   "etapa": "homologacao",
-   "rodada": 2,
-   "desde": "2026-12-16T12:44:46.974Z",
-   "aguardando": true
+   "titulo": "Avisos também por e-mail",
+   "departamento": "Base do Mirante",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-16T14:36:50.219Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -190,8 +190,10 @@
      "issues": [
       86
      ],
-     "status": "fila",
-     "ordem": 24
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-16T14:36:50.219Z"
     },
     {
      "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
@@ -307,10 +309,8 @@
      "issues": [
       84
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 2,
-     "desde": "2026-12-16T12:44:46.974Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T14:36:51.049Z"
     },
     {
      "titulo": "Material do treinamento liberado para quem concluiu",
@@ -488,17 +488,6 @@
    "itens": [
     {
      "issues": [
-      86
-     ],
-     "titulo": "Avisos também por e-mail",
-     "departamento": "Base do Mirante"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
       72
      ],
      "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
@@ -530,6 +519,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    84
+   ],
+   "titulo": "Quiz ao vivo no telão, com a turma respondendo pelo celular",
+   "departamento": "RH",
+   "quando": "2026-12-16T14:36:51.049Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     74
@@ -871,6 +869,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-16T14:20:40Z",
- "mudouEm": "2026-12-16T14:20:40Z"
+ "geradoEm": "2026-12-16T14:38:54Z",
+ "mudouEm": "2026-12-16T14:38:54Z"
 }
