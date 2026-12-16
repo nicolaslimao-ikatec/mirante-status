@@ -1,12 +1,24 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 37,
-  "obra": 0,
-  "fila": 0,
+  "homologacao": 46,
+  "obra": 1,
+  "fila": 4,
   "escopo": 1
  },
- "agora": [],
+ "agora": [
+  {
+   "issues": [
+    84
+   ],
+   "titulo": "Quiz ao vivo no telão, com a turma respondendo pelo celular",
+   "departamento": "RH",
+   "etapa": "homologacao",
+   "rodada": 2,
+   "desde": "2026-12-16T12:44:46.974Z",
+   "aguardando": true
+  }
+ ],
  "departamentos": [
   {
    "id": "base",
@@ -128,6 +140,66 @@
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-15T01:42:51.027Z"
+    },
+    {
+     "titulo": "Login abre no departamento da própria pessoa (correção)",
+     "issues": [
+      76
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T00:46:42.867Z"
+    },
+    {
+     "titulo": "Módulos de qualquer área ligados na edição do departamento, sem perder os que já estavam",
+     "issues": [
+      77,
+      78
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T10:54:07.179Z"
+    },
+    {
+     "titulo": "\"Ver como\": o suporte vê o painel do jeito que a pessoa vê, só para leitura",
+     "issues": [
+      79
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T12:44:51.445Z"
+    },
+    {
+     "titulo": "Novo endereço: /mirante",
+     "issues": [
+      74
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T13:54:31.987Z"
+    },
+    {
+     "titulo": "Organização interna do código, segunda rodada",
+     "issues": [
+      64,
+      65,
+      73,
+      69
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T13:36:51.644Z"
+    },
+    {
+     "titulo": "Avisos também por e-mail",
+     "issues": [
+      86
+     ],
+     "status": "fila",
+     "ordem": 24
+    },
+    {
+     "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
+     "issues": [
+      72
+     ],
+     "status": "fila",
+     "ordem": 26
     }
    ],
    "semItens": false
@@ -176,7 +248,7 @@
   {
    "id": "rh",
    "nome": "RH",
-   "descricao": "Treinamentos e as demandas do RH.",
+   "descricao": "Treinamentos, gamificação e as demandas do RH.",
    "modulos": [
     {
      "titulo": "Área do RH com o módulo de Treinamentos",
@@ -197,6 +269,64 @@
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-11T17:13:05.361Z"
+    },
+    {
+     "titulo": "Check-in do treinamento para quem é de outro departamento (correção)",
+     "issues": [
+      75
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-15T17:59:40.744Z"
+    },
+    {
+     "titulo": "Certificado no modelo da Ikatec",
+     "issues": [
+      80
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T01:55:37.155Z"
+    },
+    {
+     "titulo": "Ranking: média de cada área contando todas as pessoas",
+     "issues": [
+      81
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T11:53:33.477Z"
+    },
+    {
+     "titulo": "Conquistas como aluno e como treinador",
+     "issues": [
+      82
+     ],
+     "status": "homologacao",
+     "entregueEm": "2026-12-16T13:29:30.824Z"
+    },
+    {
+     "titulo": "Quiz ao vivo no telão, com a turma respondendo pelo celular",
+     "issues": [
+      84
+     ],
+     "status": "obra",
+     "etapa": "homologacao",
+     "rodada": 2,
+     "desde": "2026-12-16T12:44:46.974Z"
+    },
+    {
+     "titulo": "Material do treinamento liberado para quem concluiu",
+     "issues": [
+      83
+     ],
+     "status": "fila",
+     "ordem": 27
+    },
+    {
+     "titulo": "Personagem montável no ranking e no pódio",
+     "issues": [
+      85
+     ],
+     "status": "fila",
+     "ordem": 28
     }
    ],
    "semItens": false
@@ -353,8 +483,138 @@
    "semItens": true
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "itens": [
+    {
+     "issues": [
+      86
+     ],
+     "titulo": "Avisos também por e-mail",
+     "departamento": "Base do Mirante"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      72
+     ],
+     "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
+     "departamento": "Base do Mirante"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      83
+     ],
+     "titulo": "Material do treinamento liberado para quem concluiu",
+     "departamento": "RH"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      85
+     ],
+     "titulo": "Personagem montável no ranking e no pódio",
+     "departamento": "RH"
+    }
+   ]
+  }
+ ],
  "entregues": [
+  {
+   "issues": [
+    74
+   ],
+   "titulo": "Novo endereço: /mirante",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-16T13:54:31.987Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    64,
+    65,
+    73,
+    69
+   ],
+   "titulo": "Organização interna do código, segunda rodada",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-16T13:36:51.644Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    82
+   ],
+   "titulo": "Conquistas como aluno e como treinador",
+   "departamento": "RH",
+   "quando": "2026-12-16T13:29:30.824Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    79
+   ],
+   "titulo": "\"Ver como\": o suporte vê o painel do jeito que a pessoa vê, só para leitura",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-16T12:44:51.445Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    81
+   ],
+   "titulo": "Ranking: média de cada área contando todas as pessoas",
+   "departamento": "RH",
+   "quando": "2026-12-16T11:53:33.477Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    77,
+    78
+   ],
+   "titulo": "Módulos de qualquer área ligados na edição do departamento, sem perder os que já estavam",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-16T10:54:07.179Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    80
+   ],
+   "titulo": "Certificado no modelo da Ikatec",
+   "departamento": "RH",
+   "quando": "2026-12-16T01:55:37.155Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    76
+   ],
+   "titulo": "Login abre no departamento da própria pessoa (correção)",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-16T00:46:42.867Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    75
+   ],
+   "titulo": "Check-in do treinamento para quem é de outro departamento (correção)",
+   "departamento": "RH",
+   "quando": "2026-12-15T17:59:40.744Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     63
@@ -611,6 +871,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-16T13:58:15Z",
- "mudouEm": "2026-12-16T12:56:50Z"
+ "geradoEm": "2026-12-16T14:20:40Z",
+ "mudouEm": "2026-12-16T14:20:40Z"
 }
