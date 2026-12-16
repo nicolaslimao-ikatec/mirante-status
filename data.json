@@ -840,20 +840,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-10T15:05:23.310Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    32
-   ],
-   "titulo": "Funil: lançar vendas, período livre e filtros alinhados",
-   "departamento": "Marketing",
-   "quando": "2026-12-09T17:22:04.648Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-16T17:21:39Z",
- "mudouEm": "2026-12-16T15:19:41Z"
+ "geradoEm": "2026-12-16T17:26:47Z",
+ "mudouEm": "2026-12-16T17:26:47Z"
 }
