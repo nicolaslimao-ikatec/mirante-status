@@ -13,7 +13,7 @@
    ],
    "titulo": "Avisos também por e-mail",
    "departamento": "Base do Mirante",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-16T14:36:50.219Z",
    "aguardando": false
@@ -191,7 +191,7 @@
       86
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 1,
      "desde": "2026-12-16T14:36:50.219Z"
     },
@@ -869,6 +869,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-16T14:44:02Z",
- "mudouEm": "2026-12-16T14:44:02Z"
+ "geradoEm": "2026-12-16T15:09:29Z",
+ "mudouEm": "2026-12-16T15:09:29Z"
 }
