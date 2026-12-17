@@ -822,29 +822,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-10T16:16:37.694Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    34
-   ],
-   "titulo": "Sino com menções e pedidos em destaque",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-10T15:05:23.310Z",
-   "status": "homologacao"
-  },
-  {
-   "issues": [
-    35
-   ],
-   "titulo": "Código do card com o prefixo do departamento",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-10T15:05:23.310Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-17T14:51:53Z",
- "mudouEm": "2026-12-17T12:48:58Z"
+ "geradoEm": "2026-12-17T15:07:26Z",
+ "mudouEm": "2026-12-17T15:07:26Z"
 }
