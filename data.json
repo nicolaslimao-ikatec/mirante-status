@@ -813,20 +813,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-11T12:49:27.162Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    36
-   ],
-   "titulo": "Desenho da empresa com departamentos",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-10T16:16:37.694Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-17T16:08:43Z",
- "mudouEm": "2026-12-17T15:07:26Z"
+ "geradoEm": "2026-12-17T16:19:04Z",
+ "mudouEm": "2026-12-17T16:19:04Z"
 }
