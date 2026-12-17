@@ -186,7 +186,7 @@
       72
      ],
      "status": "fila",
-     "ordem": 35
+     "ordem": 34
     }
    ],
    "semItens": false
@@ -303,7 +303,7 @@
       83
      ],
      "status": "fila",
-     "ordem": 36
+     "ordem": 35
     },
     {
      "titulo": "Personagem montável no ranking e no pódio",
@@ -311,7 +311,7 @@
       85
      ],
      "status": "fila",
-     "ordem": 37
+     "ordem": 36
     }
    ],
    "semItens": false
@@ -818,6 +818,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-17T23:11:34Z",
- "mudouEm": "2026-12-17T23:11:34Z"
+ "geradoEm": "2026-12-17T23:16:42Z",
+ "mudouEm": "2026-12-17T23:16:42Z"
 }
