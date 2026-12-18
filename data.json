@@ -13,7 +13,7 @@
    ],
    "titulo": "Material do treinamento liberado para quem concluiu",
    "departamento": "RH",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 1,
    "desde": "2026-12-18T13:34:41.917Z",
    "aguardando": false
@@ -314,7 +314,7 @@
       83
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 1,
      "desde": "2026-12-18T13:34:41.917Z"
     },
@@ -800,6 +800,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T13:42:49Z",
- "mudouEm": "2026-12-18T13:42:49Z"
+ "geradoEm": "2026-12-18T14:08:34Z",
+ "mudouEm": "2026-12-18T14:08:34Z"
 }
