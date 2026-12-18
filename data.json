@@ -13,7 +13,7 @@
    ],
    "titulo": "Personagem montável no ranking e no pódio",
    "departamento": "RH",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 1,
    "desde": "2026-12-18T16:45:08.674Z",
    "aguardando": false
@@ -321,7 +321,7 @@
       85
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 1,
      "desde": "2026-12-18T16:45:08.674Z"
     }
@@ -760,6 +760,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T17:17:37Z",
- "mudouEm": "2026-12-18T17:17:37Z"
+ "geradoEm": "2026-12-18T17:22:46Z",
+ "mudouEm": "2026-12-18T17:22:46Z"
 }
