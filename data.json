@@ -755,20 +755,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-11T19:31:30.855Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    42
-   ],
-   "titulo": "Treinamentos recorrentes",
-   "departamento": "RH",
-   "quando": "2026-12-11T17:13:05.361Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T16:52:00Z",
- "mudouEm": "2026-12-18T16:52:00Z"
+ "geradoEm": "2026-12-18T17:17:37Z",
+ "mudouEm": "2026-12-18T17:17:37Z"
 }
