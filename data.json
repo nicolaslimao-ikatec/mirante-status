@@ -771,20 +771,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-11T16:49:58.292Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    38
-   ],
-   "titulo": "Menu e configuração por departamento",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-11T15:44:10.882Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T15:25:24Z",
- "mudouEm": "2026-12-18T15:25:24Z"
+ "geradoEm": "2026-12-18T15:45:45Z",
+ "mudouEm": "2026-12-18T15:45:45Z"
 }
