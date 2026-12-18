@@ -2,23 +2,11 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 48,
-  "obra": 1,
+  "obra": 0,
   "fila": 1,
-  "escopo": 2
+  "escopo": 3
  },
- "agora": [
-  {
-   "issues": [
-    83
-   ],
-   "titulo": "Material do treinamento liberado para quem concluiu",
-   "departamento": "RH",
-   "etapa": "homologacao",
-   "rodada": 1,
-   "desde": "2026-12-18T13:34:41.917Z",
-   "aguardando": false
-  }
- ],
+ "agora": [],
  "departamentos": [
   {
    "id": "base",
@@ -313,10 +301,7 @@
      "issues": [
       83
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-18T13:34:41.917Z"
+     "status": "escopo"
     },
     {
      "titulo": "Personagem montável no ranking e no pódio",
@@ -800,6 +785,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T14:44:35Z",
- "mudouEm": "2026-12-18T14:44:35Z"
+ "geradoEm": "2026-12-18T15:25:24Z",
+ "mudouEm": "2026-12-18T15:25:24Z"
 }
