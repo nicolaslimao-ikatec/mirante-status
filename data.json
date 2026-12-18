@@ -3,19 +3,19 @@
   "no_ar": 0,
   "homologacao": 48,
   "obra": 1,
-  "fila": 2,
-  "escopo": 1
+  "fila": 1,
+  "escopo": 2
  },
  "agora": [
   {
    "issues": [
-    72
+    83
    ],
-   "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
-   "departamento": "Base do Mirante",
-   "etapa": "homologacao",
+   "titulo": "Material do treinamento liberado para quem concluiu",
+   "departamento": "RH",
+   "etapa": "preparo",
    "rodada": 1,
-   "desde": "2026-12-18T12:40:43.487Z",
+   "desde": "2026-12-18T13:34:41.917Z",
    "aguardando": false
   }
  ],
@@ -197,10 +197,7 @@
      "issues": [
       72
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-18T12:40:43.487Z"
+     "status": "escopo"
     }
    ],
    "semItens": false
@@ -316,8 +313,10 @@
      "issues": [
       83
      ],
-     "status": "fila",
-     "ordem": 35
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-18T13:34:41.917Z"
     },
     {
      "titulo": "Personagem montável no ranking e no pódio",
@@ -483,17 +482,6 @@
   }
  ],
  "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      83
-     ],
-     "titulo": "Material do treinamento liberado para quem concluiu",
-     "departamento": "RH"
-    }
-   ]
-  },
   {
    "itens": [
     {
@@ -812,6 +800,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T13:22:22Z",
- "mudouEm": "2026-12-18T13:22:22Z"
+ "geradoEm": "2026-12-18T13:37:41Z",
+ "mudouEm": "2026-12-18T13:37:41Z"
 }
