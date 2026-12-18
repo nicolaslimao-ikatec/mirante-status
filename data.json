@@ -2,11 +2,23 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 48,
-  "obra": 0,
-  "fila": 1,
+  "obra": 1,
+  "fila": 0,
   "escopo": 3
  },
- "agora": [],
+ "agora": [
+  {
+   "issues": [
+    85
+   ],
+   "titulo": "Personagem montável no ranking e no pódio",
+   "departamento": "RH",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-18T16:45:08.674Z",
+   "aguardando": false
+  }
+ ],
  "departamentos": [
   {
    "id": "base",
@@ -308,8 +320,10 @@
      "issues": [
       85
      ],
-     "status": "fila",
-     "ordem": 37
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-18T16:45:08.674Z"
     }
    ],
    "semItens": false
@@ -466,19 +480,7 @@
    "semItens": true
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      85
-     ],
-     "titulo": "Personagem montável no ranking e no pódio",
-     "departamento": "RH"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
   {
    "issues": [
@@ -776,6 +778,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T15:45:45Z",
- "mudouEm": "2026-12-18T15:45:45Z"
+ "geradoEm": "2026-12-18T16:46:53Z",
+ "mudouEm": "2026-12-18T16:46:53Z"
 }
