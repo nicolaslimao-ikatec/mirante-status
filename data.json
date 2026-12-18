@@ -13,7 +13,7 @@
    ],
    "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
    "departamento": "Base do Mirante",
-   "etapa": "preparo",
+   "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-18T12:40:43.487Z",
    "aguardando": false
@@ -198,7 +198,7 @@
       72
      ],
      "status": "obra",
-     "etapa": "preparo",
+     "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-18T12:40:43.487Z"
     }
@@ -821,6 +821,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T12:41:02Z",
- "mudouEm": "2026-12-18T12:41:02Z"
+ "geradoEm": "2026-12-18T12:46:21Z",
+ "mudouEm": "2026-12-18T12:46:21Z"
 }
