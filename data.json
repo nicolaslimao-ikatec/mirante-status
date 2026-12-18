@@ -2,11 +2,23 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 48,
-  "obra": 0,
-  "fila": 3,
+  "obra": 1,
+  "fila": 2,
   "escopo": 1
  },
- "agora": [],
+ "agora": [
+  {
+   "issues": [
+    72
+   ],
+   "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
+   "departamento": "Base do Mirante",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-18T12:40:43.487Z",
+   "aguardando": false
+  }
+ ],
  "departamentos": [
   {
    "id": "base",
@@ -185,8 +197,10 @@
      "issues": [
       72
      ],
-     "status": "fila",
-     "ordem": 34
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-18T12:40:43.487Z"
     }
    ],
    "semItens": false
@@ -469,17 +483,6 @@
   }
  ],
  "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      72
-     ],
-     "titulo": "Organização interna: endereços do servidor gerados de uma lista só",
-     "departamento": "Base do Mirante"
-    }
-   ]
-  },
   {
    "itens": [
     {
@@ -818,6 +821,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T12:00:15Z",
- "mudouEm": "2026-12-17T23:16:42Z"
+ "geradoEm": "2026-12-18T12:41:02Z",
+ "mudouEm": "2026-12-18T12:41:02Z"
 }
