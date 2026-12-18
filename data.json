@@ -704,20 +704,11 @@
    "departamento": "Altyn Labs",
    "quando": "2026-12-12T03:41:55.466Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    48
-   ],
-   "titulo": "Como pedir nossa ajuda",
-   "departamento": "Altyn Labs",
-   "quando": "2026-12-11T23:36:18.401Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-18T22:59:08Z",
- "mudouEm": "2026-12-18T22:59:08Z"
+ "geradoEm": "2026-12-18T23:39:53Z",
+ "mudouEm": "2026-12-18T23:39:53Z"
 }
