@@ -677,20 +677,11 @@
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-12T16:03:59.118Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    45
-   ],
-   "titulo": "Tipos de demanda cadastrados pelo departamento",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-12T06:00:54.659Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-19T05:10:22Z",
- "mudouEm": "2026-12-19T04:09:18Z"
+ "geradoEm": "2026-12-19T06:01:17Z",
+ "mudouEm": "2026-12-19T06:01:17Z"
 }
