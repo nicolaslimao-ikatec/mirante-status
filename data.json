@@ -641,20 +641,11 @@
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-13T16:11:12.848Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    57
-   ],
-   "titulo": "Metas do ano, a primeira tela do painel",
-   "departamento": "Inteligência Operacional",
-   "quando": "2026-12-12T22:00:00.464Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-19T21:42:57Z",
- "mudouEm": "2026-12-19T18:39:24Z"
+ "geradoEm": "2026-12-19T22:03:20Z",
+ "mudouEm": "2026-12-19T22:03:20Z"
 }
