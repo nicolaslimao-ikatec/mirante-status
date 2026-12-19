@@ -659,20 +659,11 @@
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-12T18:39:05.358Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    56
-   ],
-   "titulo": "Prazo e comentários no projeto",
-   "departamento": "Inteligência Operacional",
-   "quando": "2026-12-12T17:29:31.878Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-19T17:07:45Z",
- "mudouEm": "2026-12-19T16:06:41Z"
+ "geradoEm": "2026-12-19T17:33:12Z",
+ "mudouEm": "2026-12-19T17:33:12Z"
 }
