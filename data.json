@@ -650,20 +650,11 @@
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-12T22:00:00.464Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    51
-   ],
-   "titulo": "Pessoas, com 9 Box",
-   "departamento": "Inteligência Operacional",
-   "quando": "2026-12-12T18:39:05.358Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-19T18:34:16Z",
- "mudouEm": "2026-12-19T17:33:12Z"
+ "geradoEm": "2026-12-19T18:39:24Z",
+ "mudouEm": "2026-12-19T18:39:24Z"
 }
