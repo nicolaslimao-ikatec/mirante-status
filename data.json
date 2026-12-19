@@ -686,20 +686,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-12T06:00:54.659Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    46
-   ],
-   "titulo": "Campos do card configuráveis por departamento",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-12T04:06:28.228Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-19T03:43:53Z",
- "mudouEm": "2026-12-19T03:43:53Z"
+ "geradoEm": "2026-12-19T04:09:18Z",
+ "mudouEm": "2026-12-19T04:09:18Z"
 }
