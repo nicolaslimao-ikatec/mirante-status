@@ -605,20 +605,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-13T21:06:14.992Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    55
-   ],
-   "titulo": "Plano de ação gerado da transcrição da reunião",
-   "departamento": "Inteligência Operacional",
-   "quando": "2026-12-13T20:21:04.451Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-20T19:36:51Z",
- "mudouEm": "2026-12-20T18:35:29Z"
+ "geradoEm": "2026-12-20T20:22:49Z",
+ "mudouEm": "2026-12-20T20:22:49Z"
 }
