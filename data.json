@@ -596,20 +596,11 @@
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-13T22:45:47.791Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    61
-   ],
-   "titulo": "Pessoas da empresa numa tela só, e conta criada no primeiro login com a Microsoft",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-13T21:06:14.992Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-20T20:22:49Z",
- "mudouEm": "2026-12-20T20:22:49Z"
+ "geradoEm": "2026-12-20T21:08:45Z",
+ "mudouEm": "2026-12-20T21:08:45Z"
 }
