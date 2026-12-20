@@ -614,20 +614,11 @@
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-13T20:21:04.451Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    60
-   ],
-   "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
-   "departamento": "Altyn Labs",
-   "quando": "2026-12-13T18:32:32.235Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-20T18:30:17Z",
- "mudouEm": "2026-12-20T18:30:17Z"
+ "geradoEm": "2026-12-20T18:35:29Z",
+ "mudouEm": "2026-12-20T18:35:29Z"
 }
