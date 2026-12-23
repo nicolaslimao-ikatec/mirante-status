@@ -1,10 +1,10 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 43,
+  "homologacao": 42,
   "obra": 0,
   "fila": 0,
-  "escopo": 9
+  "escopo": 10
  },
  "agora": [],
  "departamentos": [
@@ -196,8 +196,7 @@
     {
      "titulo": "Vincular várias pessoas do grupo pelo nome",
      "issues": [],
-     "status": "homologacao",
-     "entregueEm": "2026-12-07T11:54:26.807Z"
+     "status": "escopo"
     },
     {
      "titulo": "Demandas mais ágeis: menções, concluir com um clique e card enxuto",
@@ -465,6 +464,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T22:28:29Z",
- "mudouEm": "2026-12-23T21:27:08Z"
+ "geradoEm": "2026-12-23T22:43:47Z",
+ "mudouEm": "2026-12-23T22:43:47Z"
 }
