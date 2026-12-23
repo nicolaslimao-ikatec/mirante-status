@@ -484,23 +484,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-16T13:54:31.987Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    64,
-    65,
-    73,
-    69
-   ],
-   "titulo": "Organização interna do código, segunda rodada",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-16T13:36:51.644Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T13:30:18Z",
- "mudouEm": "2026-12-23T13:30:18Z"
+ "geradoEm": "2026-12-23T13:40:34Z",
+ "mudouEm": "2026-12-23T13:40:34Z"
 }
