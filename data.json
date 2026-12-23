@@ -1,10 +1,10 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 46,
+  "homologacao": 44,
   "obra": 0,
   "fila": 0,
-  "escopo": 6
+  "escopo": 8
  },
  "agora": [],
  "departamentos": [
@@ -319,8 +319,7 @@
     {
      "titulo": "Inovação: portfólio de projetos e plano de ação",
      "issues": [],
-     "status": "homologacao",
-     "entregueEm": "2026-12-05T00:01:39.598Z"
+     "status": "escopo"
     },
     {
      "titulo": "Visão geral",
@@ -378,8 +377,7 @@
     {
      "titulo": "Projetos, com o mesmo módulo Inovação",
      "issues": [],
-     "status": "homologacao",
-     "entregueEm": "2026-12-05T00:01:39.598Z"
+     "status": "escopo"
     },
     {
      "titulo": "Prazo e comentários no projeto",
@@ -468,6 +466,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T16:39:53Z",
- "mudouEm": "2026-12-23T15:38:22Z"
+ "geradoEm": "2026-12-23T16:50:07Z",
+ "mudouEm": "2026-12-23T16:50:07Z"
 }
