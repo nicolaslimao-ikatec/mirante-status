@@ -1,10 +1,10 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 44,
+  "homologacao": 43,
   "obra": 0,
   "fila": 0,
-  "escopo": 8
+  "escopo": 9
  },
  "agora": [],
  "departamentos": [
@@ -21,8 +21,7 @@
     {
      "titulo": "Tela inicial de cada área",
      "issues": [],
-     "status": "homologacao",
-     "entregueEm": "2026-12-06T22:25:51.071Z"
+     "status": "escopo"
     },
     {
      "titulo": "Sino com menções e pedidos em destaque",
@@ -466,6 +465,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T20:56:19Z",
- "mudouEm": "2026-12-23T16:50:07Z"
+ "geradoEm": "2026-12-23T21:27:08Z",
+ "mudouEm": "2026-12-23T21:27:08Z"
 }
