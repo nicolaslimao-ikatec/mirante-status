@@ -514,20 +514,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-16T12:44:51.445Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    81
-   ],
-   "titulo": "Ranking: média de cada área contando todas as pessoas",
-   "departamento": "RH",
-   "quando": "2026-12-16T11:53:33.477Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T11:07:08Z",
- "mudouEm": "2026-12-23T11:07:08Z"
+ "geradoEm": "2026-12-23T11:58:12Z",
+ "mudouEm": "2026-12-23T11:58:12Z"
 }
