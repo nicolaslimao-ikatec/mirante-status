@@ -523,39 +523,11 @@
    "departamento": "RH",
    "quando": "2026-12-16T11:53:33.477Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    77,
-    78
-   ],
-   "titulo": "Módulos de qualquer área ligados na edição do departamento, sem perder os que já estavam",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-16T10:54:07.179Z",
-   "status": "homologacao"
-  },
-  {
-   "issues": [
-    80
-   ],
-   "titulo": "Certificado no modelo da Ikatec",
-   "departamento": "RH",
-   "quando": "2026-12-16T01:55:37.155Z",
-   "status": "homologacao"
-  },
-  {
-   "issues": [
-    76
-   ],
-   "titulo": "Login abre no departamento da própria pessoa (correção)",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-16T00:46:42.867Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-22T20:10:57Z",
- "mudouEm": "2026-12-22T18:04:57Z"
+ "geradoEm": "2026-12-23T11:07:08Z",
+ "mudouEm": "2026-12-23T11:07:08Z"
 }
