@@ -505,20 +505,11 @@
    "departamento": "RH",
    "quando": "2026-12-16T13:29:30.824Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    79
-   ],
-   "titulo": "\"Ver como\": o suporte vê o painel do jeito que a pessoa vê, só para leitura",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-16T12:44:51.445Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T11:58:12Z",
- "mudouEm": "2026-12-23T11:58:12Z"
+ "geradoEm": "2026-12-23T12:49:16Z",
+ "mudouEm": "2026-12-23T12:49:16Z"
 }
