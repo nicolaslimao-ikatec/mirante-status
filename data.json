@@ -474,20 +474,11 @@
    "departamento": "RH",
    "quando": "2026-12-16T14:36:51.049Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    74
-   ],
-   "titulo": "Novo endereço: /mirante",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-16T13:54:31.987Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T13:45:42Z",
- "mudouEm": "2026-12-23T13:45:42Z"
+ "geradoEm": "2026-12-23T13:55:57Z",
+ "mudouEm": "2026-12-23T13:55:57Z"
 }
