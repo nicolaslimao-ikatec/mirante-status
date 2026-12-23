@@ -496,20 +496,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-16T13:36:51.644Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    82
-   ],
-   "titulo": "Conquistas como aluno e como treinador",
-   "departamento": "RH",
-   "quando": "2026-12-16T13:29:30.824Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T12:49:16Z",
- "mudouEm": "2026-12-23T12:49:16Z"
+ "geradoEm": "2026-12-23T13:30:18Z",
+ "mudouEm": "2026-12-23T13:30:18Z"
 }
