@@ -1,10 +1,10 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 48,
+  "homologacao": 47,
   "obra": 0,
   "fila": 0,
-  "escopo": 4
+  "escopo": 5
  },
  "agora": [],
  "departamentos": [
@@ -239,8 +239,7 @@
     {
      "titulo": "Área do RH com o módulo de Treinamentos",
      "issues": [],
-     "status": "homologacao",
-     "entregueEm": "2026-12-04T19:36:27.116Z"
+     "status": "escopo"
     },
     {
      "titulo": "Arquivar treinamento",
@@ -489,6 +488,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-23T13:40:34Z",
- "mudouEm": "2026-12-23T13:40:34Z"
+ "geradoEm": "2026-12-23T13:45:42Z",
+ "mudouEm": "2026-12-23T13:45:42Z"
 }
