@@ -213,8 +213,7 @@
       30,
       31
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-09T12:51:44.191Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Funil: lançar vendas, período livre e filtros alinhados",
@@ -462,6 +461,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-24T12:21:48Z",
- "mudouEm": "2026-12-24T02:08:50Z"
+ "geradoEm": "2026-12-24T12:57:27Z",
+ "mudouEm": "2026-12-24T12:57:27Z"
 }
