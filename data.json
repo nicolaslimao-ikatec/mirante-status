@@ -56,8 +56,7 @@
      "issues": [
       38
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-11T15:44:10.882Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Checklist no card, com prazo e responsável",
@@ -456,6 +455,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-24T22:20:10Z",
- "mudouEm": "2026-12-24T22:20:10Z"
+ "geradoEm": "2026-12-24T23:01:09Z",
+ "mudouEm": "2026-12-24T23:01:09Z"
 }
