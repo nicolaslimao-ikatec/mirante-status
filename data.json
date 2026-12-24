@@ -1,10 +1,10 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 41,
+  "homologacao": 40,
   "obra": 0,
   "fila": 0,
-  "escopo": 11
+  "escopo": 12
  },
  "agora": [],
  "departamentos": [
@@ -240,8 +240,7 @@
     {
      "titulo": "Arquivar treinamento",
      "issues": [],
-     "status": "homologacao",
-     "entregueEm": "2026-12-08T15:48:34.093Z"
+     "status": "escopo"
     },
     {
      "titulo": "Treinamentos recorrentes",
@@ -463,6 +462,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-24T01:53:29Z",
- "mudouEm": "2026-12-24T00:51:48Z"
+ "geradoEm": "2026-12-24T02:08:50Z",
+ "mudouEm": "2026-12-24T02:08:50Z"
 }
