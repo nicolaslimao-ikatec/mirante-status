@@ -63,8 +63,7 @@
      "issues": [
       43
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-11T16:49:58.292Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Papéis por departamento e departamento aberto",
@@ -455,6 +454,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-24T23:01:09Z",
- "mudouEm": "2026-12-24T23:01:09Z"
+ "geradoEm": "2026-12-24T23:47:08Z",
+ "mudouEm": "2026-12-24T23:47:08Z"
 }
