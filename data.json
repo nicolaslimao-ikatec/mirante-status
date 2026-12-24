@@ -42,8 +42,7 @@
      "issues": [
       36
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-10T16:16:37.694Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Empresa com vários departamentos e acesso por departamento",
@@ -458,6 +457,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-24T21:28:59Z",
- "mudouEm": "2026-12-24T20:27:54Z"
+ "geradoEm": "2026-12-24T21:59:43Z",
+ "mudouEm": "2026-12-24T21:59:43Z"
 }
