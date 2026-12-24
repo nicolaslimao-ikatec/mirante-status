@@ -28,16 +28,14 @@
      "issues": [
       34
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-10T15:05:23.310Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Código do card com o prefixo do departamento",
      "issues": [
       35
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-10T15:05:23.310Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Desenho da empresa com departamentos",
@@ -460,6 +458,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-24T19:57:13Z",
- "mudouEm": "2026-12-24T16:53:20Z"
+ "geradoEm": "2026-12-24T20:27:54Z",
+ "mudouEm": "2026-12-24T20:27:54Z"
 }
