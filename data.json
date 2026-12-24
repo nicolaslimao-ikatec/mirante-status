@@ -1,10 +1,10 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 40,
+  "homologacao": 39,
   "obra": 0,
   "fila": 0,
-  "escopo": 12
+  "escopo": 13
  },
  "agora": [],
  "departamentos": [
@@ -49,8 +49,7 @@
      "issues": [
       37
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-11T12:49:27.162Z"
+     "status": "escopo"
     },
     {
      "titulo": "Menu e configuração por departamento",
@@ -457,6 +456,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-24T21:59:43Z",
- "mudouEm": "2026-12-24T21:59:43Z"
+ "geradoEm": "2026-12-24T22:20:10Z",
+ "mudouEm": "2026-12-24T22:20:10Z"
 }
