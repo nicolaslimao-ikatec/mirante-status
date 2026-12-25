@@ -239,8 +239,7 @@
      "issues": [
       42
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-11T17:13:05.361Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Check-in do treinamento para quem é de outro departamento (correção)",
@@ -454,6 +453,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-25T22:55:38Z",
- "mudouEm": "2026-12-24T23:47:08Z"
+ "geradoEm": "2026-12-25T23:46:55Z",
+ "mudouEm": "2026-12-25T23:46:55Z"
 }
