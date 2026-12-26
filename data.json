@@ -351,8 +351,7 @@
      "issues": [
       50
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-12T16:03:59.118Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Projetos, com o mesmo módulo Inovação",
@@ -446,6 +445,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-26T23:28:55Z",
- "mudouEm": "2026-12-26T23:28:55Z"
+ "geradoEm": "2026-12-26T23:44:46Z",
+ "mudouEm": "2026-12-26T23:44:46Z"
 }
