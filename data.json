@@ -318,8 +318,7 @@
      "issues": [
       48
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-11T23:36:18.401Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Painel aberto ao grupo, só para leitura",
@@ -450,6 +449,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-26T19:47:30Z",
- "mudouEm": "2026-12-26T19:47:30Z"
+ "geradoEm": "2026-12-26T20:50:14Z",
+ "mudouEm": "2026-12-26T20:50:14Z"
 }
