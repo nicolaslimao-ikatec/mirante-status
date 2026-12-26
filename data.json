@@ -70,8 +70,7 @@
      "issues": [
       39
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-11T19:31:30.855Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Ícone escolhido por departamento",
@@ -453,6 +452,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-26T18:52:32Z",
- "mudouEm": "2026-12-25T23:46:55Z"
+ "geradoEm": "2026-12-26T19:09:35Z",
+ "mudouEm": "2026-12-26T19:09:35Z"
 }
