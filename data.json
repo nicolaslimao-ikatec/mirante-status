@@ -84,8 +84,7 @@
      "issues": [
       46
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-12T04:06:28.228Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Tipos de demanda cadastrados pelo departamento",
@@ -448,6 +447,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-26T21:12:20Z",
- "mudouEm": "2026-12-26T21:12:20Z"
+ "geradoEm": "2026-12-26T21:59:12Z",
+ "mudouEm": "2026-12-26T21:59:12Z"
 }
