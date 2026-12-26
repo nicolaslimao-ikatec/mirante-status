@@ -312,8 +312,7 @@
      "issues": [
       44
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-11T22:00:03.462Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Como pedir nossa ajuda",
@@ -452,6 +451,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-26T19:09:35Z",
- "mudouEm": "2026-12-26T19:09:35Z"
+ "geradoEm": "2026-12-26T19:31:23Z",
+ "mudouEm": "2026-12-26T19:31:23Z"
 }
