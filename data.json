@@ -325,8 +325,7 @@
      "issues": [
       47
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-12T03:41:55.466Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
@@ -449,6 +448,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-26T20:50:14Z",
- "mudouEm": "2026-12-26T20:50:14Z"
+ "geradoEm": "2026-12-26T21:12:20Z",
+ "mudouEm": "2026-12-26T21:12:20Z"
 }
