@@ -363,8 +363,7 @@
      "issues": [
       56
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-12T17:29:31.878Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Pessoas, com 9 Box",
@@ -445,6 +444,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-27T00:47:31Z",
- "mudouEm": "2026-12-26T23:44:46Z"
+ "geradoEm": "2026-12-27T01:13:53Z",
+ "mudouEm": "2026-12-27T01:13:53Z"
 }
