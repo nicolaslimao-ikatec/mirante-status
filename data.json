@@ -409,8 +409,7 @@
      "issues": [
       59
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-14T11:38:31.917Z"
+     "status": "homologacao"
     }
    ],
    "semItens": false
@@ -435,6 +434,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-27T08:46:55Z",
- "mudouEm": "2026-12-27T07:44:34Z"
+ "geradoEm": "2026-12-27T09:38:51Z",
+ "mudouEm": "2026-12-27T09:38:51Z"
 }
