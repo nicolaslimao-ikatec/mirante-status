@@ -403,8 +403,7 @@
      "issues": [
       58
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-13T22:45:47.791Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Semáforo das metas e aviso de meta atrasada",
@@ -437,6 +436,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-27T06:00:10Z",
- "mudouEm": "2026-12-27T06:00:10Z"
+ "geradoEm": "2026-12-27T07:02:48Z",
+ "mudouEm": "2026-12-27T07:02:48Z"
 }
