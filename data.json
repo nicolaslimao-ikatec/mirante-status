@@ -98,8 +98,7 @@
      "issues": [
       61
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-13T21:06:14.992Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
@@ -438,6 +437,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-27T04:57:54Z",
- "mudouEm": "2026-12-27T04:57:54Z"
+ "geradoEm": "2026-12-27T06:00:10Z",
+ "mudouEm": "2026-12-27T06:00:10Z"
 }
