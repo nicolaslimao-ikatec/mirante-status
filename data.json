@@ -112,8 +112,7 @@
      "issues": [
       63
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-15T01:42:51.027Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Login abre no departamento da própria pessoa (correção)",
@@ -434,6 +433,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-27T22:05:06Z",
- "mudouEm": "2026-12-27T09:38:51Z"
+ "geradoEm": "2026-12-27T22:56:31Z",
+ "mudouEm": "2026-12-27T22:56:31Z"
 }
