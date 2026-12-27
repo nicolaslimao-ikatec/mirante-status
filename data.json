@@ -385,8 +385,7 @@
      "issues": [
       54
      ],
-     "status": "homologacao",
-     "entregueEm": "2026-12-13T16:11:12.848Z"
+     "status": "homologacao"
     },
     {
      "titulo": "Plano de ação gerado da transcrição da reunião",
@@ -442,6 +441,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-27T02:37:41Z",
- "mudouEm": "2026-12-27T01:34:51Z"
+ "geradoEm": "2026-12-27T02:58:22Z",
+ "mudouEm": "2026-12-27T02:58:22Z"
 }
