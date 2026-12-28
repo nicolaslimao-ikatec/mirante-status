@@ -13,7 +13,7 @@
    ],
    "titulo": "Liderança, gerência e diretoria na ficha da pessoa",
    "departamento": "Inteligência Operacional",
-   "etapa": "preparo",
+   "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-28T19:39:13.745Z",
    "aguardando": false
@@ -376,7 +376,7 @@
       185
      ],
      "status": "fila",
-     "ordem": 94
+     "ordem": 95
     }
    ],
    "semItens": false
@@ -884,7 +884,7 @@
       186
      ],
      "status": "obra",
-     "etapa": "preparo",
+     "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-28T19:39:13.745Z"
     },
@@ -902,7 +902,7 @@
       188
      ],
      "status": "fila",
-     "ordem": 95
+     "ordem": 94
     }
    ],
    "semItens": false
@@ -1037,10 +1037,10 @@
    "itens": [
     {
      "issues": [
-      185
+      188
      ],
-     "titulo": "Links para outras ferramentas no Início dos módulos",
-     "departamento": "Base do Mirante"
+     "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
+     "departamento": "Inteligência Operacional"
     }
    ]
   },
@@ -1048,10 +1048,10 @@
    "itens": [
     {
      "issues": [
-      188
+      185
      ],
-     "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
-     "departamento": "Inteligência Operacional"
+     "titulo": "Links para outras ferramentas no Início dos módulos",
+     "departamento": "Base do Mirante"
     }
    ]
   }
@@ -1415,6 +1415,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T19:40:59Z",
- "mudouEm": "2026-12-28T19:40:59Z"
+ "geradoEm": "2026-12-28T19:46:10Z",
+ "mudouEm": "2026-12-28T19:46:10Z"
 }
