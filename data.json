@@ -1,24 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 98,
-  "obra": 1,
+  "homologacao": 99,
+  "obra": 0,
   "fila": 0,
   "escopo": 12
  },
- "agora": [
-  {
-   "issues": [
-    179
-   ],
-   "titulo": "Link direto abre os projetos no departamento certo para quem participa",
-   "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 1,
-   "desde": "2026-12-28T13:15:59.762Z",
-   "aguardando": true
-  }
- ],
+ "agora": [],
  "departamentos": [
   {
    "id": "base",
@@ -835,10 +823,8 @@
      "issues": [
       179
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-28T13:15:59.762Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-28T15:11:48.900Z"
     },
     {
      "titulo": "Na ficha do projeto, \"Próximos passos\" vira \"Plano de Ação\"",
@@ -978,6 +964,15 @@
  ],
  "proximos": [],
  "entregues": [
+  {
+   "issues": [
+    179
+   ],
+   "titulo": "Link direto abre os projetos no departamento certo para quem participa",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-28T15:11:48.900Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     178
@@ -1300,6 +1295,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T15:01:31Z",
- "mudouEm": "2026-12-28T15:01:31Z"
+ "geradoEm": "2026-12-28T15:16:56Z",
+ "mudouEm": "2026-12-28T15:16:56Z"
 }
