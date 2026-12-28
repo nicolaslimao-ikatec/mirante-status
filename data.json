@@ -1,10 +1,10 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 43,
+  "homologacao": 93,
   "obra": 1,
   "fila": 1,
-  "escopo": 62
+  "escopo": 12
  },
  "agora": [
   {
@@ -13,7 +13,7 @@
    ],
    "titulo": "Cada pessoa escolhe a ordem dos seus departamentos no menu",
    "departamento": "Base do Mirante",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-28T11:15:30.313Z",
    "aguardando": false
@@ -28,103 +28,118 @@
     {
      "titulo": "Menu lateral com ícones por área",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-04T23:46:35.040Z"
     },
     {
      "titulo": "Tela inicial de cada área",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-06T22:25:51.071Z"
     },
     {
      "titulo": "Sino com menções e pedidos em destaque",
      "issues": [
       34
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-10T15:05:23.310Z"
     },
     {
      "titulo": "Código do card com o prefixo do departamento",
      "issues": [
       35
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-10T15:05:23.310Z"
     },
     {
      "titulo": "Desenho da empresa com departamentos",
      "issues": [
       36
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-10T16:16:37.694Z"
     },
     {
      "titulo": "Empresa com vários departamentos e acesso por departamento",
      "issues": [
       37
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T12:49:27.162Z"
     },
     {
      "titulo": "Menu e configuração por departamento",
      "issues": [
       38
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T15:44:10.882Z"
     },
     {
      "titulo": "Checklist no card, com prazo e responsável",
      "issues": [
       43
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T16:49:58.292Z"
     },
     {
      "titulo": "Papéis por departamento e departamento aberto",
      "issues": [
       39
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T19:31:30.855Z"
     },
     {
      "titulo": "Ícone escolhido por departamento",
      "issues": [
       41
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T22:58:52.762Z"
     },
     {
      "titulo": "Campos do card configuráveis por departamento",
      "issues": [
       46
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T04:06:28.228Z"
     },
     {
      "titulo": "Tipos de demanda cadastrados pelo departamento",
      "issues": [
       45
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T06:00:54.659Z"
     },
     {
      "titulo": "Pessoas da empresa numa tela só, e conta criada no primeiro login com a Microsoft",
      "issues": [
       61
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T21:06:14.992Z"
     },
     {
      "titulo": "Configurações da empresa com Pessoas, Cargos e Departamentos, um cargo por pessoa",
      "issues": [
       62
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-14T02:09:01.476Z"
     },
     {
      "titulo": "Administrador da empresa troca o cargo de uma pessoa (correção)",
      "issues": [
       63
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-15T01:42:51.027Z"
     },
     {
      "titulo": "Login abre no departamento da própria pessoa (correção)",
@@ -201,70 +216,80 @@
       122,
       133
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-22T15:00:18.856Z"
     },
     {
      "titulo": "Suporte da plataforma entra direto na empresa padrão",
      "issues": [
       112
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T18:06:11.626Z"
     },
     {
      "titulo": "Ficha do card em painel lateral, no centro ou em página, com navegação pelo teclado",
      "issues": [
       117
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-21T12:23:14.792Z"
     },
     {
      "titulo": "Card do Kanban configurável: o que aparece no card, limite por coluna e raias",
      "issues": [
       118
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-21T14:48:23.543Z"
     },
     {
      "titulo": "Menu lateral aberto empurra a tela em vez de cobri-la",
      "issues": [
       121
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-21T16:17:24.604Z"
     },
     {
      "titulo": "Campo de data aceita digitar e o calendário abre dentro das janelas (correção)",
      "issues": [
       129
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-22T11:45:31.907Z"
     },
     {
      "titulo": "Calendário para assinar no Outlook",
      "issues": [
       135
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-23T16:46:50.650Z"
     },
     {
      "titulo": "Filtro \"Só os meus\" inclui quem está no checklist do card",
      "issues": [
       138
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T02:03:46.640Z"
     },
     {
      "titulo": "Comentários com o mais recente no topo, marcação com @ e respostas",
      "issues": [
       140
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T07:26:37.326Z"
     },
     {
      "titulo": "Ajustes de tela: textos longos, ranking vazio e ficha do projeto",
      "issues": [
       170
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-26T19:28:58.617Z"
     },
     {
      "titulo": "Esteira de testes e publicação mais rápida e confiável",
@@ -292,7 +317,8 @@
       159,
       161
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-27T05:58:08.008Z"
     },
     {
      "titulo": "Desempenho: quadro e telas grandes mais leves",
@@ -300,14 +326,16 @@
       158,
       162
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-27T07:00:02.283Z"
     },
     {
      "titulo": "Bibliotecas atualizadas",
      "issues": [
       167
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-26T19:06:14.469Z"
     },
     {
      "titulo": "Testes automáticos dos fluxos revisados",
@@ -315,7 +343,8 @@
       171,
       172
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-27T09:34:29.895Z"
     },
     {
      "titulo": "Cada pessoa escolhe a ordem dos seus departamentos no menu",
@@ -323,7 +352,7 @@
       177
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 1,
      "desde": "2026-12-28T11:15:30.313Z"
     },
@@ -346,12 +375,14 @@
     {
      "titulo": "Vincular várias pessoas do grupo pelo nome",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-07T11:54:26.807Z"
     },
     {
      "titulo": "Demandas mais ágeis: menções, concluir com um clique e card enxuto",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-07T22:51:11.439Z"
     },
     {
      "titulo": "Organização interna do quadro de demandas",
@@ -363,14 +394,16 @@
       30,
       31
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-09T12:51:44.191Z"
     },
     {
      "titulo": "Funil: lançar vendas, período livre e filtros alinhados",
      "issues": [
       32
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-09T17:22:04.648Z"
     },
     {
      "titulo": "Funil: vendas acumuladas no mês e leads só da unidade certa (correção)",
@@ -378,7 +411,8 @@
       95,
       96
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-17T16:17:13.476Z"
     },
     {
      "titulo": "Funil: escolha do produto na mesma tela, com os números de cada produto",
@@ -386,7 +420,8 @@
       97,
       131
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-23T15:33:48.094Z"
     },
     {
      "titulo": "Inteligência comercial para a gestão: indicadores do mês, dados, analítico anual e visão executiva",
@@ -396,7 +431,8 @@
       125,
       126
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T00:51:13.311Z"
     },
     {
      "titulo": "Funil: conferência dos números junto com o marketing",
@@ -416,19 +452,22 @@
     {
      "titulo": "Área do RH com o módulo de Treinamentos",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-04T19:36:27.116Z"
     },
     {
      "titulo": "Arquivar treinamento",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-08T15:48:34.093Z"
     },
     {
      "titulo": "Treinamentos recorrentes",
      "issues": [
       42
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T17:13:05.361Z"
     },
     {
      "titulo": "Check-in do treinamento para quem é de outro departamento (correção)",
@@ -475,14 +514,16 @@
      "issues": [
       83
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T15:23:03.250Z"
     },
     {
      "titulo": "Personagem montável no ranking e no pódio",
      "issues": [
       85
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T18:46:08.700Z"
     }
    ],
    "semItens": false
@@ -495,35 +536,40 @@
     {
      "titulo": "Inovação: portfólio de projetos e plano de ação",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-05T00:01:39.598Z"
     },
     {
      "titulo": "Visão geral",
      "issues": [
       44
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T22:00:03.462Z"
     },
     {
      "titulo": "Como pedir nossa ajuda",
      "issues": [
       48
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-11T23:36:18.401Z"
     },
     {
      "titulo": "Painel aberto ao grupo, só para leitura",
      "issues": [
       47
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T03:41:55.466Z"
     },
     {
      "titulo": "Projetos no formato da planilha de iniciativas, com estado Concluído",
      "issues": [
       60
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T18:32:32.235Z"
     },
     {
      "titulo": "Formação, Notícias e Cursos",
@@ -535,14 +581,16 @@
      "issues": [
       119
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-21T19:55:50.890Z"
     },
     {
      "titulo": "Card do projeto mais claro: área, categoria e tipo",
      "issues": [
       120
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-21T13:15:53.538Z"
     },
     {
      "titulo": "Projetos agrupados por situação e empresas do grupo numa ordem fixa",
@@ -550,28 +598,32 @@
       127,
       136
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-22T19:15:19.080Z"
     },
     {
      "titulo": "Ficha do projeto mais enxuta",
      "issues": [
       128
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-22T16:02:06.464Z"
     },
     {
      "titulo": "Pessoas do projeto ligadas às contas",
      "issues": [
       130
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-23T12:04:39.263Z"
     },
     {
      "titulo": "\"Saúde e atualizações\" liga e desliga por departamento",
      "issues": [
       134
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-23T13:43:35.476Z"
     }
    ],
    "semItens": false
@@ -586,68 +638,78 @@
      "issues": [
       50
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T16:03:59.118Z"
     },
     {
      "titulo": "Projetos, com o mesmo módulo Inovação",
      "issues": [],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-05T00:01:39.598Z"
     },
     {
      "titulo": "Prazo e comentários no projeto",
      "issues": [
       56
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T17:29:31.878Z"
     },
     {
      "titulo": "Pessoas, com 9 Box",
      "issues": [
       51
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T18:39:05.358Z"
     },
     {
      "titulo": "Plano de ação em kanban, com colunas editáveis",
      "issues": [
       53
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T17:12:52.842Z"
     },
     {
      "titulo": "Reuniões com calendário e recorrência",
      "issues": [
       54
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T16:11:12.848Z"
     },
     {
      "titulo": "Plano de ação gerado da transcrição da reunião",
      "issues": [
       55
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T20:21:04.451Z"
     },
     {
      "titulo": "Metas do ano, a primeira tela do painel",
      "issues": [
       57
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-12T22:00:00.464Z"
     },
     {
      "titulo": "Projetos e ações ligados a uma meta",
      "issues": [
       58
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-13T22:45:47.791Z"
     },
     {
      "titulo": "Semáforo das metas e aviso de meta atrasada",
      "issues": [
       59
      ],
-     "status": "homologacao"
+     "status": "homologacao",
+     "entregueEm": "2026-12-14T11:38:31.917Z"
     },
     {
      "titulo": "Código curto da meta (R1, E1, F1), único no ano",
@@ -655,7 +717,8 @@
       89,
       174
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-27T23:08:34.914Z"
     },
     {
      "titulo": "Pessoas, responsáveis e donos escolhidos entre as contas da empresa",
@@ -664,14 +727,15 @@
       137
      ],
      "status": "homologacao",
-     "entregueEm": "2026-12-17T15:14:37.182Z"
+     "entregueEm": "2026-12-22T20:51:35.673Z"
     },
     {
      "titulo": "Prazos do Plano de Ação no calendário",
      "issues": [
       91
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-17T14:31:44.273Z"
     },
     {
      "titulo": "Projetos com várias metas e campos de planejamento",
@@ -679,21 +743,24 @@
       92,
       113
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T19:34:20.267Z"
     },
     {
      "titulo": "Visão por meta: projetos e ações por situação e por pessoa",
      "issues": [
       93
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-17T19:08:07.827Z"
     },
     {
      "titulo": "Atualização do projeto a partir da reunião, só para a gestão",
      "issues": [
       94
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-17T19:48:59.094Z"
     },
     {
      "titulo": "Ficha da meta em abas",
@@ -701,14 +768,16 @@
       111,
       143
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T10:58:23.355Z"
     },
     {
      "titulo": "Ordem de Tipos, Frentes e Verticais, e o quadro segue essa ordem",
      "issues": [
       114
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T20:36:41.220Z"
     },
     {
      "titulo": "Quem participa do projeto ganha acesso automático",
@@ -716,7 +785,8 @@
       132,
       169
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-26T20:48:57.381Z"
     },
     {
      "titulo": "Ficha do projeto mais limpa, com próximos passos e o papel de cada pessoa",
@@ -725,7 +795,8 @@
       141,
       142
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T09:42:49.854Z"
     },
     {
      "titulo": "Pessoas: ficha no centro, ausências, plano de ação e calendário",
@@ -734,28 +805,32 @@
       146,
       147
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T16:50:57.452Z"
     },
     {
      "titulo": "Reuniões vira Agenda",
      "issues": [
       145
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T12:52:52.429Z"
     },
     {
      "titulo": "Avisos e @ só para quem vê o departamento",
      "issues": [
       173
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-27T23:25:00.290Z"
     },
     {
      "titulo": "Cards do departamento com o prefixo IO",
      "issues": [
       176
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-27T22:51:28.192Z"
     }
    ],
    "semItens": false
@@ -777,14 +852,16 @@
      "issues": [
       98
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T02:00:17.063Z"
     },
     {
      "titulo": "Conexão com a Digisac do departamento",
      "issues": [
       99
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T04:09:24.358Z"
     },
     {
      "titulo": "Carteira de clientes e importação",
@@ -800,7 +877,8 @@
       101,
       168
      ],
-     "status": "escopo"
+     "status": "homologacao",
+     "entregueEm": "2026-12-24T23:43:15.200Z"
     },
     {
      "titulo": "Coletas agendadas: atendimento, reclamações, risco e campanhas",
@@ -885,6 +963,73 @@
  "entregues": [
   {
    "issues": [
+    173
+   ],
+   "titulo": "Avisos e @ só para quem vê o departamento",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-27T23:25:00.290Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    89,
+    174
+   ],
+   "titulo": "Código curto da meta (R1, E1, F1), único no ano",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-27T23:08:34.914Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    176
+   ],
+   "titulo": "Cards do departamento com o prefixo IO",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-27T22:51:28.192Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    171,
+    172
+   ],
+   "titulo": "Testes automáticos dos fluxos revisados",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-27T09:34:29.895Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    158,
+    162
+   ],
+   "titulo": "Desempenho: quadro e telas grandes mais leves",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-27T07:00:02.283Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    159,
+    161
+   ],
+   "titulo": "Organização interna do código, terceira rodada",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-27T05:58:08.008Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
     115,
     116,
     148,
@@ -894,11 +1039,250 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-27T02:55:22.522Z",
    "status": "homologacao"
+  },
+  {
+   "issues": [
+    132,
+    169
+   ],
+   "titulo": "Quem participa do projeto ganha acesso automático",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-26T20:48:57.381Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    170
+   ],
+   "titulo": "Ajustes de tela: textos longos, ranking vazio e ficha do projeto",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-26T19:28:58.617Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    167
+   ],
+   "titulo": "Bibliotecas atualizadas",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-26T19:06:14.469Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    101,
+    168
+   ],
+   "titulo": "Dados do CS recebidos automaticamente e tela Dados",
+   "departamento": "CS",
+   "quando": "2026-12-24T23:43:15.200Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    144,
+    146,
+    147
+   ],
+   "titulo": "Pessoas: ficha no centro, ausências, plano de ação e calendário",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-24T16:50:57.452Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    145
+   ],
+   "titulo": "Reuniões vira Agenda",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-24T12:52:52.429Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    111,
+    143
+   ],
+   "titulo": "Ficha da meta em abas",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-24T10:58:23.355Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    139,
+    141,
+    142
+   ],
+   "titulo": "Ficha do projeto mais limpa, com próximos passos e o papel de cada pessoa",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-24T09:42:49.854Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    140
+   ],
+   "titulo": "Comentários com o mais recente no topo, marcação com @ e respostas",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-24T07:26:37.326Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    138
+   ],
+   "titulo": "Filtro \"Só os meus\" inclui quem está no checklist do card",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-24T02:03:46.640Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    123,
+    124,
+    125,
+    126
+   ],
+   "titulo": "Inteligência comercial para a gestão: indicadores do mês, dados, analítico anual e visão executiva",
+   "departamento": "Marketing",
+   "quando": "2026-12-24T00:51:13.311Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    135
+   ],
+   "titulo": "Calendário para assinar no Outlook",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-23T16:46:50.650Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    97,
+    131
+   ],
+   "titulo": "Funil: escolha do produto na mesma tela, com os números de cada produto",
+   "departamento": "Marketing",
+   "quando": "2026-12-23T15:33:48.094Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    134
+   ],
+   "titulo": "\"Saúde e atualizações\" liga e desliga por departamento",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-23T13:43:35.476Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    130
+   ],
+   "titulo": "Pessoas do projeto ligadas às contas",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-23T12:04:39.263Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    90,
+    137
+   ],
+   "titulo": "Pessoas, responsáveis e donos escolhidos entre as contas da empresa",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-22T20:51:35.673Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    127,
+    136
+   ],
+   "titulo": "Projetos agrupados por situação e empresas do grupo numa ordem fixa",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-22T19:15:19.080Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    128
+   ],
+   "titulo": "Ficha do projeto mais enxuta",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-22T16:02:06.464Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    122,
+    133
+   ],
+   "titulo": "Sincronização automática religada na homologação",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-22T15:00:18.856Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    129
+   ],
+   "titulo": "Campo de data aceita digitar e o calendário abre dentro das janelas (correção)",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-22T11:45:31.907Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    119
+   ],
+   "titulo": "Projetos em lista, grade e linha do tempo, com saúde e visões salvas",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-21T19:55:50.890Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    121
+   ],
+   "titulo": "Menu lateral aberto empurra a tela em vez de cobri-la",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-21T16:17:24.604Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    118
+   ],
+   "titulo": "Card do Kanban configurável: o que aparece no card, limite por coluna e raias",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-21T14:48:23.543Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    120
+   ],
+   "titulo": "Card do projeto mais claro: área, categoria e tipo",
+   "departamento": "Altyn Labs",
+   "quando": "2026-12-21T13:15:53.538Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
+    117
+   ],
+   "titulo": "Ficha do card em painel lateral, no centro ou em página, com navegação pelo teclado",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-21T12:23:14.792Z",
+   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T12:00:01Z",
- "mudouEm": "2026-12-28T12:00:01Z"
+ "geradoEm": "2026-12-28T12:00:31Z",
+ "mudouEm": "2026-12-28T12:00:31Z"
 }
