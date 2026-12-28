@@ -1,22 +1,22 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 101,
+  "homologacao": 102,
   "obra": 1,
-  "fila": 4,
+  "fila": 3,
   "escopo": 12
  },
  "agora": [
   {
    "issues": [
-    182
+    187
    ],
-   "titulo": "Pessoas: a ficha nasce de uma conta da empresa",
+   "titulo": "O responsável do projeto adiciona pessoas e define o papel de cada uma",
    "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 2,
-   "desde": "2026-12-28T15:54:27.060Z",
-   "aguardando": true
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-28T18:09:05.801Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -867,10 +867,8 @@
      "issues": [
       182
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 2,
-     "desde": "2026-12-28T15:54:27.060Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-28T18:09:05.111Z"
     },
     {
      "titulo": "Editar projeto em abas",
@@ -893,8 +891,10 @@
      "issues": [
       187
      ],
-     "status": "fila",
-     "ordem": 92
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-28T18:09:05.801Z"
     },
     {
      "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
@@ -1037,17 +1037,6 @@
    "itens": [
     {
      "issues": [
-      187
-     ],
-     "titulo": "O responsável do projeto adiciona pessoas e define o papel de cada uma",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
       186
      ],
      "titulo": "Liderança, gerência e diretoria na ficha da pessoa",
@@ -1079,6 +1068,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    182
+   ],
+   "titulo": "Pessoas: a ficha nasce de uma conta da empresa",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-28T18:09:05.111Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     184
@@ -1419,6 +1417,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T18:07:53Z",
- "mudouEm": "2026-12-28T18:07:53Z"
+ "geradoEm": "2026-12-28T18:13:07Z",
+ "mudouEm": "2026-12-28T18:13:07Z"
 }
