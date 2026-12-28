@@ -14,7 +14,7 @@
    "titulo": "Pessoas: a ficha nasce de uma conta da empresa",
    "departamento": "Inteligência Operacional",
    "etapa": "codigo",
-   "rodada": 1,
+   "rodada": 2,
    "desde": "2026-12-28T15:54:27.060Z",
    "aguardando": false
   },
@@ -893,7 +893,7 @@
      ],
      "status": "obra",
      "etapa": "codigo",
-     "rodada": 1,
+     "rodada": 2,
      "desde": "2026-12-28T15:54:27.060Z"
     },
     {
@@ -1427,6 +1427,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T16:49:54Z",
- "mudouEm": "2026-12-28T16:49:54Z"
+ "geradoEm": "2026-12-28T17:00:20Z",
+ "mudouEm": "2026-12-28T17:00:20Z"
 }
