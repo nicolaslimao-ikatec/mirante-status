@@ -4,7 +4,7 @@
   "homologacao": 96,
   "obra": 1,
   "fila": 0,
-  "escopo": 12
+  "escopo": 13
  },
  "agora": [
   {
@@ -831,6 +831,13 @@
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-27T22:51:28.192Z"
+    },
+    {
+     "titulo": "Link direto abre os projetos no departamento certo para quem participa",
+     "issues": [
+      179
+     ],
+     "status": "escopo"
     }
    ],
    "semItens": false
@@ -1284,6 +1291,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T13:02:23Z",
- "mudouEm": "2026-12-28T13:02:23Z"
+ "geradoEm": "2026-12-28T13:07:33Z",
+ "mudouEm": "2026-12-28T13:07:33Z"
 }
