@@ -2,11 +2,45 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 99,
-  "obra": 0,
-  "fila": 0,
+  "obra": 3,
+  "fila": 2,
   "escopo": 12
  },
- "agora": [],
+ "agora": [
+  {
+   "issues": [
+    182
+   ],
+   "titulo": "Pessoas: a ficha nasce de uma conta da empresa",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-28T15:54:27.060Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    183
+   ],
+   "titulo": "Editar projeto em abas",
+   "departamento": "Inteligência Operacional",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-28T15:54:28.701Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    184
+   ],
+   "titulo": "Início dos módulos: departamentos numa grade, com busca",
+   "departamento": "Base do Mirante",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-28T15:54:31.439Z",
+   "aguardando": false
+  }
+ ],
  "departamentos": [
   {
    "id": "base",
@@ -349,6 +383,24 @@
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-28T14:46:20.246Z"
+    },
+    {
+     "titulo": "Início dos módulos: departamentos numa grade, com busca",
+     "issues": [
+      184
+     ],
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-28T15:54:31.439Z"
+    },
+    {
+     "titulo": "Links para outras ferramentas no Início dos módulos",
+     "issues": [
+      185
+     ],
+     "status": "fila",
+     "ordem": 94
     }
    ],
    "semItens": false
@@ -833,6 +885,34 @@
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-28T14:12:50.185Z"
+    },
+    {
+     "titulo": "Pessoas: a ficha nasce de uma conta da empresa",
+     "issues": [
+      182
+     ],
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-28T15:54:27.060Z"
+    },
+    {
+     "titulo": "Editar projeto em abas",
+     "issues": [
+      183
+     ],
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-28T15:54:28.701Z"
+    },
+    {
+     "titulo": "Liderança, gerência e diretoria na ficha da pessoa",
+     "issues": [
+      186
+     ],
+     "status": "fila",
+     "ordem": 93
     }
    ],
    "semItens": false
@@ -962,7 +1042,30 @@
    "semItens": false
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "itens": [
+    {
+     "issues": [
+      186
+     ],
+     "titulo": "Liderança, gerência e diretoria na ficha da pessoa",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      185
+     ],
+     "titulo": "Links para outras ferramentas no Início dos módulos",
+     "departamento": "Base do Mirante"
+    }
+   ]
+  }
+ ],
  "entregues": [
   {
    "issues": [
@@ -1295,6 +1398,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T15:16:56Z",
- "mudouEm": "2026-12-28T15:16:56Z"
+ "geradoEm": "2026-12-28T15:58:01Z",
+ "mudouEm": "2026-12-28T15:58:01Z"
 }
