@@ -3,7 +3,7 @@
   "no_ar": 0,
   "homologacao": 99,
   "obra": 3,
-  "fila": 3,
+  "fila": 4,
   "escopo": 12
  },
  "agora": [
@@ -27,7 +27,7 @@
    "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-28T15:54:28.701Z",
-   "aguardando": false
+   "aguardando": true
   },
   {
    "issues": [
@@ -36,7 +36,7 @@
    "titulo": "Início dos módulos: departamentos numa grade, com busca",
    "departamento": "Base do Mirante",
    "etapa": "codigo",
-   "rodada": 1,
+   "rodada": 2,
    "desde": "2026-12-28T15:54:31.439Z",
    "aguardando": false
   }
@@ -391,7 +391,7 @@
      ],
      "status": "obra",
      "etapa": "codigo",
-     "rodada": 1,
+     "rodada": 2,
      "desde": "2026-12-28T15:54:31.439Z"
     },
     {
@@ -921,6 +921,14 @@
      ],
      "status": "fila",
      "ordem": 92
+    },
+    {
+     "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
+     "issues": [
+      188
+     ],
+     "status": "fila",
+     "ordem": 95
     }
    ],
    "semItens": false
@@ -1081,6 +1089,17 @@
      ],
      "titulo": "Links para outras ferramentas no Início dos módulos",
      "departamento": "Base do Mirante"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      188
+     ],
+     "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
+     "departamento": "Inteligência Operacional"
     }
    ]
   }
@@ -1408,6 +1427,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T16:44:41Z",
- "mudouEm": "2026-12-28T16:44:41Z"
+ "geradoEm": "2026-12-28T16:49:54Z",
+ "mudouEm": "2026-12-28T16:49:54Z"
 }
