@@ -1,7 +1,7 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 94,
+  "homologacao": 96,
   "obra": 1,
   "fila": 0,
   "escopo": 12
@@ -838,9 +838,22 @@
   {
    "id": "suporte",
    "nome": "Suporte",
-   "descricao": "O time mandou o que precisa. As etapas entram no roadmap depois do desenho.",
-   "modulos": [],
-   "semItens": true
+   "descricao": "O histórico de cada cliente e o controle dos atendimentos da equipe.",
+   "modulos": [
+    {
+     "titulo": "Histórico do cliente: chamados, cards e issues de cada cliente num lugar só",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T20:34:43.577Z"
+    },
+    {
+     "titulo": "Atendentes: equipe, indicadores, resolução no primeiro contato e análises com IA",
+     "issues": [],
+     "status": "homologacao",
+     "entregueEm": "2026-12-18T20:34:43.577Z"
+    }
+   ],
+   "semItens": false
   },
   {
    "id": "cx",
@@ -1271,6 +1284,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T12:26:16Z",
- "mudouEm": "2026-12-28T12:26:16Z"
+ "geradoEm": "2026-12-28T12:51:09Z",
+ "mudouEm": "2026-12-28T12:51:09Z"
 }
