@@ -1,23 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 97,
-  "obra": 2,
+  "homologacao": 98,
+  "obra": 1,
   "fila": 0,
   "escopo": 12
  },
  "agora": [
-  {
-   "issues": [
-    178
-   ],
-   "titulo": "Cada pessoa escolhe a ordem dos módulos de cada departamento",
-   "departamento": "Base do Mirante",
-   "etapa": "homologacao",
-   "rodada": 5,
-   "desde": "2026-12-28T12:17:53.400Z",
-   "aguardando": true
-  },
   {
    "issues": [
     179
@@ -370,10 +359,8 @@
      "issues": [
       178
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 5,
-     "desde": "2026-12-28T12:17:53.400Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-28T14:46:20.246Z"
     }
    ],
    "semItens": false
@@ -993,6 +980,15 @@
  "entregues": [
   {
    "issues": [
+    178
+   ],
+   "titulo": "Cada pessoa escolhe a ordem dos módulos de cada departamento",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-28T14:46:20.246Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
     180
    ],
    "titulo": "Na ficha do projeto, \"Próximos passos\" vira \"Plano de Ação\"",
@@ -1299,20 +1295,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-21T16:17:24.604Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    118
-   ],
-   "titulo": "Card do Kanban configurável: o que aparece no card, limite por coluna e raias",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-21T14:48:23.543Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T14:40:47Z",
- "mudouEm": "2026-12-28T14:40:47Z"
+ "geradoEm": "2026-12-28T14:51:11Z",
+ "mudouEm": "2026-12-28T14:51:11Z"
 }
