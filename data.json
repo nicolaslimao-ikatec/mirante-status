@@ -24,7 +24,7 @@
    ],
    "titulo": "Link direto abre os projetos no departamento certo para quem participa",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 1,
    "desde": "2026-12-28T13:15:59.762Z",
    "aguardando": false
@@ -849,7 +849,7 @@
       179
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 1,
      "desde": "2026-12-28T13:15:59.762Z"
     },
@@ -1313,6 +1313,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T14:25:14Z",
- "mudouEm": "2026-12-28T14:25:14Z"
+ "geradoEm": "2026-12-28T14:35:35Z",
+ "mudouEm": "2026-12-28T14:35:35Z"
 }
