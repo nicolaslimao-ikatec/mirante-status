@@ -35,7 +35,7 @@
    ],
    "titulo": "Na ficha do projeto, \"Próximos passos\" vira \"Plano de Ação\"",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 1,
    "desde": "2026-12-28T13:17:01.136Z",
    "aguardando": false
@@ -870,7 +870,7 @@
       180
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 1,
      "desde": "2026-12-28T13:17:01.136Z"
     }
@@ -1317,6 +1317,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T13:23:03Z",
- "mudouEm": "2026-12-28T13:23:03Z"
+ "geradoEm": "2026-12-28T13:33:27Z",
+ "mudouEm": "2026-12-28T13:33:27Z"
 }
