@@ -1,22 +1,22 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 93,
+  "homologacao": 94,
   "obra": 1,
-  "fila": 1,
+  "fila": 0,
   "escopo": 12
  },
  "agora": [
   {
    "issues": [
-    177
+    178
    ],
-   "titulo": "Cada pessoa escolhe a ordem dos seus departamentos no menu",
+   "titulo": "Cada pessoa escolhe a ordem dos módulos de cada departamento",
    "departamento": "Base do Mirante",
-   "etapa": "homologacao",
+   "etapa": "codigo",
    "rodada": 1,
-   "desde": "2026-12-28T11:15:30.313Z",
-   "aguardando": true
+   "desde": "2026-12-28T12:17:53.400Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -351,18 +351,18 @@
      "issues": [
       177
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-28T11:15:30.313Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-28T12:17:53.459Z"
     },
     {
      "titulo": "Cada pessoa escolhe a ordem dos módulos de cada departamento",
      "issues": [
       178
      ],
-     "status": "fila",
-     "ordem": 90
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-28T12:17:53.400Z"
     }
    ],
    "semItens": false
@@ -947,20 +947,17 @@
    "semItens": false
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      178
-     ],
-     "titulo": "Cada pessoa escolhe a ordem dos módulos de cada departamento",
-     "departamento": "Base do Mirante"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
+  {
+   "issues": [
+    177
+   ],
+   "titulo": "Cada pessoa escolhe a ordem dos seus departamentos no menu",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-28T12:17:53.459Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     173
@@ -1283,6 +1280,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T12:05:41Z",
- "mudouEm": "2026-12-28T12:05:41Z"
+ "geradoEm": "2026-12-28T12:21:06Z",
+ "mudouEm": "2026-12-28T12:21:06Z"
 }
