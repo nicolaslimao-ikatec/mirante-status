@@ -35,7 +35,7 @@
    ],
    "titulo": "Início dos módulos: departamentos numa grade, com busca",
    "departamento": "Base do Mirante",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 2,
    "desde": "2026-12-28T15:54:31.439Z",
    "aguardando": false
@@ -390,7 +390,7 @@
       184
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 2,
      "desde": "2026-12-28T15:54:31.439Z"
     },
@@ -1427,6 +1427,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T17:00:20Z",
- "mudouEm": "2026-12-28T17:00:20Z"
+ "geradoEm": "2026-12-28T17:15:53Z",
+ "mudouEm": "2026-12-28T17:15:53Z"
 }
