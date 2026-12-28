@@ -24,7 +24,7 @@
    ],
    "titulo": "Editar projeto em abas",
    "departamento": "Inteligência Operacional",
-   "etapa": "revisao",
+   "etapa": "testes",
    "rodada": 1,
    "desde": "2026-12-28T15:54:28.701Z",
    "aguardando": false
@@ -902,7 +902,7 @@
       183
      ],
      "status": "obra",
-     "etapa": "revisao",
+     "etapa": "testes",
      "rodada": 1,
      "desde": "2026-12-28T15:54:28.701Z"
     },
@@ -1403,20 +1403,11 @@
    "departamento": "Altyn Labs",
    "quando": "2026-12-21T19:55:50.890Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    121
-   ],
-   "titulo": "Menu lateral aberto empurra a tela em vez de cobri-la",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-21T16:17:24.604Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T16:13:34Z",
- "mudouEm": "2026-12-28T16:13:34Z"
+ "geradoEm": "2026-12-28T16:18:46Z",
+ "mudouEm": "2026-12-28T16:18:46Z"
 }
