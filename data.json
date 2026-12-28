@@ -3,7 +3,7 @@
   "no_ar": 0,
   "homologacao": 103,
   "obra": 1,
-  "fila": 2,
+  "fila": 3,
   "escopo": 12
  },
  "agora": [
@@ -16,7 +16,7 @@
    "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-28T19:39:13.745Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -376,7 +376,7 @@
       185
      ],
      "status": "fila",
-     "ordem": 95
+     "ordem": 96
     }
    ],
    "semItens": false
@@ -903,6 +903,14 @@
      ],
      "status": "fila",
      "ordem": 94
+    },
+    {
+     "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
+     "issues": [
+      189
+     ],
+     "status": "fila",
+     "ordem": 95
     }
    ],
    "semItens": false
@@ -1040,6 +1048,17 @@
       188
      ],
      "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  },
+  {
+   "itens": [
+    {
+     "issues": [
+      189
+     ],
+     "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
      "departamento": "Inteligência Operacional"
     }
    ]
@@ -1406,6 +1425,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T21:03:41Z",
- "mudouEm": "2026-12-28T21:03:41Z"
+ "geradoEm": "2026-12-28T21:08:53Z",
+ "mudouEm": "2026-12-28T21:08:53Z"
 }
