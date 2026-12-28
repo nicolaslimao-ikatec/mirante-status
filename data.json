@@ -13,10 +13,10 @@
    ],
    "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
    "departamento": "Inteligência Operacional",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 1,
    "desde": "2026-12-28T21:17:21.639Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -900,7 +900,7 @@
       188
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 1,
      "desde": "2026-12-28T21:17:21.639Z"
     },
@@ -1423,6 +1423,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T22:00:16Z",
- "mudouEm": "2026-12-28T22:00:16Z"
+ "geradoEm": "2026-12-28T22:36:08Z",
+ "mudouEm": "2026-12-28T22:36:08Z"
 }
