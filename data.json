@@ -1,22 +1,22 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 103,
+  "homologacao": 104,
   "obra": 1,
-  "fila": 3,
+  "fila": 2,
   "escopo": 12
  },
  "agora": [
   {
    "issues": [
-    186
+    188
    ],
-   "titulo": "Liderança, gerência e diretoria na ficha da pessoa",
+   "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
    "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
+   "etapa": "preparo",
    "rodada": 1,
-   "desde": "2026-12-28T19:39:13.745Z",
-   "aguardando": true
+   "desde": "2026-12-28T21:17:21.639Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -883,10 +883,8 @@
      "issues": [
       186
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-28T19:39:13.745Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-28T21:17:21.436Z"
     },
     {
      "titulo": "O responsável do projeto adiciona pessoas e define o papel de cada uma",
@@ -901,8 +899,10 @@
      "issues": [
       188
      ],
-     "status": "fila",
-     "ordem": 94
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-28T21:17:21.639Z"
     },
     {
      "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
@@ -1045,17 +1045,6 @@
    "itens": [
     {
      "issues": [
-      188
-     ],
-     "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
       189
      ],
      "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
@@ -1076,6 +1065,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    186
+   ],
+   "titulo": "Liderança, gerência e diretoria na ficha da pessoa",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-28T21:17:21.436Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     187
@@ -1425,6 +1423,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T21:08:53Z",
- "mudouEm": "2026-12-28T21:08:53Z"
+ "geradoEm": "2026-12-28T21:19:10Z",
+ "mudouEm": "2026-12-28T21:19:10Z"
 }
