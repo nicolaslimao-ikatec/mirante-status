@@ -14,7 +14,7 @@
    "titulo": "Cada pessoa escolhe a ordem dos módulos de cada departamento",
    "departamento": "Base do Mirante",
    "etapa": "codigo",
-   "rodada": 4,
+   "rodada": 5,
    "desde": "2026-12-28T12:17:53.400Z",
    "aguardando": false
   },
@@ -24,7 +24,7 @@
    ],
    "titulo": "Link direto abre os projetos no departamento certo para quem participa",
    "departamento": "Inteligência Operacional",
-   "etapa": "preparo",
+   "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-28T13:15:59.762Z",
    "aguardando": false
@@ -35,7 +35,7 @@
    ],
    "titulo": "Na ficha do projeto, \"Próximos passos\" vira \"Plano de Ação\"",
    "departamento": "Inteligência Operacional",
-   "etapa": "preparo",
+   "etapa": "codigo",
    "rodada": 1,
    "desde": "2026-12-28T13:17:01.136Z",
    "aguardando": false
@@ -383,7 +383,7 @@
      ],
      "status": "obra",
      "etapa": "codigo",
-     "rodada": 4,
+     "rodada": 5,
      "desde": "2026-12-28T12:17:53.400Z"
     }
    ],
@@ -860,7 +860,7 @@
       179
      ],
      "status": "obra",
-     "etapa": "preparo",
+     "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-28T13:15:59.762Z"
     },
@@ -870,7 +870,7 @@
       180
      ],
      "status": "obra",
-     "etapa": "preparo",
+     "etapa": "codigo",
      "rodada": 1,
      "desde": "2026-12-28T13:17:01.136Z"
     }
@@ -1317,6 +1317,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T13:17:50Z",
- "mudouEm": "2026-12-28T13:17:50Z"
+ "geradoEm": "2026-12-28T13:23:03Z",
+ "mudouEm": "2026-12-28T13:23:03Z"
 }
