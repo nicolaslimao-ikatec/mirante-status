@@ -24,7 +24,7 @@
    ],
    "titulo": "Editar projeto em abas",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 1,
    "desde": "2026-12-28T15:54:28.701Z",
    "aguardando": false
@@ -902,7 +902,7 @@
       183
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 1,
      "desde": "2026-12-28T15:54:28.701Z"
     },
@@ -1417,6 +1417,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T16:03:13Z",
- "mudouEm": "2026-12-28T16:03:13Z"
+ "geradoEm": "2026-12-28T16:13:34Z",
+ "mudouEm": "2026-12-28T16:13:34Z"
 }
