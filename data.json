@@ -1,22 +1,22 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 104,
+  "homologacao": 105,
   "obra": 1,
-  "fila": 2,
+  "fila": 1,
   "escopo": 12
  },
  "agora": [
   {
    "issues": [
-    188
+    189
    ],
-   "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
+   "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
    "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
+   "etapa": "preparo",
    "rodada": 1,
-   "desde": "2026-12-28T21:17:21.639Z",
-   "aguardando": true
+   "desde": "2026-12-28T22:53:22.750Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -899,18 +899,18 @@
      "issues": [
       188
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-28T21:17:21.639Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-28T22:53:22.830Z"
     },
     {
      "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
      "issues": [
       189
      ],
-     "status": "fila",
-     "ordem": 95
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-28T22:53:22.750Z"
     }
    ],
    "semItens": false
@@ -1045,17 +1045,6 @@
    "itens": [
     {
      "issues": [
-      189
-     ],
-     "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  },
-  {
-   "itens": [
-    {
-     "issues": [
       185
      ],
      "titulo": "Links para outras ferramentas no Início dos módulos",
@@ -1065,6 +1054,15 @@
   }
  ],
  "entregues": [
+  {
+   "issues": [
+    188
+   ],
+   "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-28T22:53:22.830Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     186
@@ -1423,6 +1421,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T22:36:08Z",
- "mudouEm": "2026-12-28T22:36:08Z"
+ "geradoEm": "2026-12-28T22:56:39Z",
+ "mudouEm": "2026-12-28T22:56:39Z"
 }
