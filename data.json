@@ -13,7 +13,7 @@
    ],
    "titulo": "Cada pessoa escolhe a ordem dos módulos de cada departamento",
    "departamento": "Base do Mirante",
-   "etapa": "codigo",
+   "etapa": "testes",
    "rodada": 5,
    "desde": "2026-12-28T12:17:53.400Z",
    "aguardando": false
@@ -382,7 +382,7 @@
       178
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "testes",
      "rodada": 5,
      "desde": "2026-12-28T12:17:53.400Z"
     }
@@ -1317,6 +1317,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T13:33:27Z",
- "mudouEm": "2026-12-28T13:33:27Z"
+ "geradoEm": "2026-12-28T13:59:20Z",
+ "mudouEm": "2026-12-28T13:59:20Z"
 }
