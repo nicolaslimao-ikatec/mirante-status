@@ -13,7 +13,7 @@
    ],
    "titulo": "Projeto mestre: subprojetos ligados a um projeto de outro departamento",
    "departamento": "Inteligência Operacional",
-   "etapa": "codigo",
+   "etapa": "revisao",
    "rodada": 1,
    "desde": "2026-12-28T21:17:21.639Z",
    "aguardando": false
@@ -900,7 +900,7 @@
       188
      ],
      "status": "obra",
-     "etapa": "codigo",
+     "etapa": "revisao",
      "rodada": 1,
      "desde": "2026-12-28T21:17:21.639Z"
     },
@@ -1423,6 +1423,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T21:24:19Z",
- "mudouEm": "2026-12-28T21:24:19Z"
+ "geradoEm": "2026-12-28T21:55:05Z",
+ "mudouEm": "2026-12-28T21:55:05Z"
 }
