@@ -1401,20 +1401,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-22T11:45:31.907Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    119
-   ],
-   "titulo": "Projetos em lista, grade e linha do tempo, com saúde e visões salvas",
-   "departamento": "Altyn Labs",
-   "quando": "2026-12-21T19:55:50.890Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T19:46:10Z",
- "mudouEm": "2026-12-28T19:46:10Z"
+ "geradoEm": "2026-12-28T19:56:29Z",
+ "mudouEm": "2026-12-28T19:56:29Z"
 }
