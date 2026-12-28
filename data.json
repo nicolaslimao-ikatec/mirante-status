@@ -2,9 +2,9 @@
  "resumo": {
   "no_ar": 0,
   "homologacao": 96,
-  "obra": 1,
+  "obra": 3,
   "fila": 0,
-  "escopo": 13
+  "escopo": 12
  },
  "agora": [
   {
@@ -16,6 +16,28 @@
    "etapa": "codigo",
    "rodada": 4,
    "desde": "2026-12-28T12:17:53.400Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    179
+   ],
+   "titulo": "Link direto abre os projetos no departamento certo para quem participa",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-28T13:15:59.762Z",
+   "aguardando": false
+  },
+  {
+   "issues": [
+    180
+   ],
+   "titulo": "Na ficha do projeto, \"Próximos passos\" vira \"Plano de Ação\"",
+   "departamento": "Inteligência Operacional",
+   "etapa": "preparo",
+   "rodada": 1,
+   "desde": "2026-12-28T13:17:01.136Z",
    "aguardando": false
   }
  ],
@@ -837,7 +859,20 @@
      "issues": [
       179
      ],
-     "status": "escopo"
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-28T13:15:59.762Z"
+    },
+    {
+     "titulo": "Na ficha do projeto, \"Próximos passos\" vira \"Plano de Ação\"",
+     "issues": [
+      180
+     ],
+     "status": "obra",
+     "etapa": "preparo",
+     "rodada": 1,
+     "desde": "2026-12-28T13:17:01.136Z"
     }
    ],
    "semItens": false
@@ -1277,20 +1312,11 @@
    "departamento": "Base do Mirante",
    "quando": "2026-12-21T14:48:23.543Z",
    "status": "homologacao"
-  },
-  {
-   "issues": [
-    120
-   ],
-   "titulo": "Card do projeto mais claro: área, categoria e tipo",
-   "departamento": "Altyn Labs",
-   "quando": "2026-12-21T13:15:53.538Z",
-   "status": "homologacao"
   }
  ],
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T13:07:33Z",
- "mudouEm": "2026-12-28T13:07:33Z"
+ "geradoEm": "2026-12-28T13:17:50Z",
+ "mudouEm": "2026-12-28T13:17:50Z"
 }
