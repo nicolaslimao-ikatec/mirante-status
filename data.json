@@ -13,7 +13,7 @@
    ],
    "titulo": "O responsável do projeto adiciona pessoas e define o papel de cada uma",
    "departamento": "Inteligência Operacional",
-   "etapa": "revisao",
+   "etapa": "testes",
    "rodada": 1,
    "desde": "2026-12-28T18:09:05.801Z",
    "aguardando": false
@@ -892,7 +892,7 @@
       187
      ],
      "status": "obra",
-     "etapa": "revisao",
+     "etapa": "testes",
      "rodada": 1,
      "desde": "2026-12-28T18:09:05.801Z"
     },
@@ -1417,6 +1417,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-28T18:49:19Z",
- "mudouEm": "2026-12-28T18:49:19Z"
+ "geradoEm": "2026-12-28T18:54:32Z",
+ "mudouEm": "2026-12-28T18:54:32Z"
 }
