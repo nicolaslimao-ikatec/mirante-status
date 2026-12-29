@@ -357,7 +357,7 @@
       190
      ],
      "status": "homologacao",
-     "entregueEm": "2026-12-28T18:06:27.784Z"
+     "entregueEm": "2026-12-29T10:22:57.953Z"
     },
     {
      "titulo": "Links para outras ferramentas no Início dos módulos",
@@ -1045,6 +1045,16 @@
  "entregues": [
   {
    "issues": [
+    184,
+    190
+   ],
+   "titulo": "Início dos módulos: departamentos numa grade, com busca",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-29T10:22:57.953Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
     185
    ],
    "titulo": "Links para outras ferramentas no Início dos módulos",
@@ -1097,16 +1107,6 @@
    "titulo": "Pessoas: a ficha nasce de uma conta da empresa",
    "departamento": "Inteligência Operacional",
    "quando": "2026-12-28T18:09:05.111Z",
-   "status": "homologacao"
-  },
-  {
-   "issues": [
-    184,
-    190
-   ],
-   "titulo": "Início dos módulos: departamentos numa grade, com busca",
-   "departamento": "Base do Mirante",
-   "quando": "2026-12-28T18:06:27.784Z",
    "status": "homologacao"
   },
   {
@@ -1431,6 +1431,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-29T09:53:28Z",
- "mudouEm": "2026-12-29T09:53:28Z"
+ "geradoEm": "2026-12-29T10:24:28Z",
+ "mudouEm": "2026-12-29T10:24:28Z"
 }
