@@ -353,7 +353,8 @@
     {
      "titulo": "Início dos módulos: departamentos numa grade, com busca",
      "issues": [
-      184
+      184,
+      190
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-28T18:06:27.784Z"
@@ -893,7 +894,9 @@
     {
      "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
      "issues": [
-      189
+      189,
+      191,
+      192
      ],
      "status": "homologacao",
      "entregueEm": "2026-12-29T01:00:59.318Z"
@@ -1026,7 +1029,19 @@
    "semItens": false
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "itens": [
+    {
+     "issues": [
+      191
+     ],
+     "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
+     "departamento": "Inteligência Operacional"
+    }
+   ]
+  }
+ ],
  "entregues": [
   {
    "issues": [
@@ -1039,7 +1054,9 @@
   },
   {
    "issues": [
-    189
+    189,
+    191,
+    192
    ],
    "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
    "departamento": "Inteligência Operacional",
@@ -1084,7 +1101,8 @@
   },
   {
    "issues": [
-    184
+    184,
+    190
    ],
    "titulo": "Início dos módulos: departamentos numa grade, com busca",
    "departamento": "Base do Mirante",
@@ -1413,6 +1431,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-29T09:17:30Z",
- "mudouEm": "2026-12-29T02:07:07Z"
+ "geradoEm": "2026-12-29T09:53:28Z",
+ "mudouEm": "2026-12-29T09:53:28Z"
 }
