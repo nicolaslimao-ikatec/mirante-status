@@ -1,22 +1,22 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 105,
+  "homologacao": 106,
   "obra": 1,
-  "fila": 1,
+  "fila": 0,
   "escopo": 12
  },
  "agora": [
   {
    "issues": [
-    189
+    185
    ],
-   "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
-   "departamento": "Inteligência Operacional",
-   "etapa": "homologacao",
-   "rodada": 3,
-   "desde": "2026-12-28T22:53:22.750Z",
-   "aguardando": true
+   "titulo": "Links para outras ferramentas no Início dos módulos",
+   "departamento": "Base do Mirante",
+   "etapa": "codigo",
+   "rodada": 1,
+   "desde": "2026-12-29T01:00:58.805Z",
+   "aguardando": false
   }
  ],
  "departamentos": [
@@ -375,8 +375,10 @@
      "issues": [
       185
      ],
-     "status": "fila",
-     "ordem": 96
+     "status": "obra",
+     "etapa": "codigo",
+     "rodada": 1,
+     "desde": "2026-12-29T01:00:58.805Z"
     }
    ],
    "semItens": false
@@ -907,10 +909,8 @@
      "issues": [
       189
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 3,
-     "desde": "2026-12-28T22:53:22.750Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-29T01:00:59.318Z"
     }
    ],
    "semItens": false
@@ -1040,20 +1040,17 @@
    "semItens": false
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      185
-     ],
-     "titulo": "Links para outras ferramentas no Início dos módulos",
-     "departamento": "Base do Mirante"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
+  {
+   "issues": [
+    189
+   ],
+   "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-29T01:00:59.318Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     188
@@ -1421,6 +1418,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-29T00:39:31Z",
- "mudouEm": "2026-12-29T00:39:31Z"
+ "geradoEm": "2026-12-29T01:05:17Z",
+ "mudouEm": "2026-12-29T01:05:17Z"
 }
