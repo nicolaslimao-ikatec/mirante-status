@@ -899,7 +899,7 @@
       192
      ],
      "status": "homologacao",
-     "entregueEm": "2026-12-29T10:37:14.381Z"
+     "entregueEm": "2026-12-29T11:20:16.087Z"
     }
    ],
    "semItens": false
@@ -1039,7 +1039,7 @@
    ],
    "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
    "departamento": "Inteligência Operacional",
-   "quando": "2026-12-29T10:37:14.381Z",
+   "quando": "2026-12-29T11:20:16.087Z",
    "status": "homologacao"
   },
   {
@@ -1419,6 +1419,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-29T10:39:53Z",
- "mudouEm": "2026-12-29T10:39:53Z"
+ "geradoEm": "2026-12-29T11:21:02Z",
+ "mudouEm": "2026-12-29T11:21:02Z"
 }
