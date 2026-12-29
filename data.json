@@ -1,24 +1,12 @@
 {
  "resumo": {
   "no_ar": 0,
-  "homologacao": 106,
-  "obra": 1,
+  "homologacao": 107,
+  "obra": 0,
   "fila": 0,
   "escopo": 12
  },
- "agora": [
-  {
-   "issues": [
-    185
-   ],
-   "titulo": "Links para outras ferramentas no Início dos módulos",
-   "departamento": "Base do Mirante",
-   "etapa": "homologacao",
-   "rodada": 1,
-   "desde": "2026-12-29T01:00:58.805Z",
-   "aguardando": true
-  }
- ],
+ "agora": [],
  "departamentos": [
   {
    "id": "base",
@@ -375,10 +363,8 @@
      "issues": [
       185
      ],
-     "status": "obra",
-     "etapa": "homologacao",
-     "rodada": 1,
-     "desde": "2026-12-29T01:00:58.805Z"
+     "status": "homologacao",
+     "entregueEm": "2026-12-29T02:06:20.742Z"
     }
    ],
    "semItens": false
@@ -1044,6 +1030,15 @@
  "entregues": [
   {
    "issues": [
+    185
+   ],
+   "titulo": "Links para outras ferramentas no Início dos módulos",
+   "departamento": "Base do Mirante",
+   "quando": "2026-12-29T02:06:20.742Z",
+   "status": "homologacao"
+  },
+  {
+   "issues": [
     189
    ],
    "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
@@ -1418,6 +1413,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-29T02:01:57Z",
- "mudouEm": "2026-12-29T02:01:57Z"
+ "geradoEm": "2026-12-29T02:07:07Z",
+ "mudouEm": "2026-12-29T02:07:07Z"
 }
