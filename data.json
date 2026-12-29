@@ -13,10 +13,10 @@
    ],
    "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
    "departamento": "Inteligência Operacional",
-   "etapa": "testes",
+   "etapa": "homologacao",
    "rodada": 3,
    "desde": "2026-12-28T22:53:22.750Z",
-   "aguardando": false
+   "aguardando": true
   }
  ],
  "departamentos": [
@@ -908,7 +908,7 @@
       189
      ],
      "status": "obra",
-     "etapa": "testes",
+     "etapa": "homologacao",
      "rodada": 3,
      "desde": "2026-12-28T22:53:22.750Z"
     }
@@ -1421,6 +1421,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-29T00:18:55Z",
- "mudouEm": "2026-12-29T00:18:55Z"
+ "geradoEm": "2026-12-29T00:39:31Z",
+ "mudouEm": "2026-12-29T00:39:31Z"
 }
