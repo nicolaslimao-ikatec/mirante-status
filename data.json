@@ -899,7 +899,7 @@
       192
      ],
      "status": "homologacao",
-     "entregueEm": "2026-12-29T01:00:59.318Z"
+     "entregueEm": "2026-12-29T10:37:14.381Z"
     }
    ],
    "semItens": false
@@ -1029,20 +1029,19 @@
    "semItens": false
   }
  ],
- "proximos": [
-  {
-   "itens": [
-    {
-     "issues": [
-      191
-     ],
-     "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
-     "departamento": "Inteligência Operacional"
-    }
-   ]
-  }
- ],
+ "proximos": [],
  "entregues": [
+  {
+   "issues": [
+    189,
+    191,
+    192
+   ],
+   "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
+   "departamento": "Inteligência Operacional",
+   "quando": "2026-12-29T10:37:14.381Z",
+   "status": "homologacao"
+  },
   {
    "issues": [
     184,
@@ -1060,17 +1059,6 @@
    "titulo": "Links para outras ferramentas no Início dos módulos",
    "departamento": "Base do Mirante",
    "quando": "2026-12-29T02:06:20.742Z",
-   "status": "homologacao"
-  },
-  {
-   "issues": [
-    189,
-    191,
-    192
-   ],
-   "titulo": "Fundir um projeto no projeto mestre, sem perder o histórico dele",
-   "departamento": "Inteligência Operacional",
-   "quando": "2026-12-29T01:00:59.318Z",
    "status": "homologacao"
   },
   {
@@ -1431,6 +1419,6 @@
  "producao": {
   "ultimaAtualizacao": "2026-11-11T11:58:37.000+00:00"
  },
- "geradoEm": "2026-12-29T10:24:28Z",
- "mudouEm": "2026-12-29T10:24:28Z"
+ "geradoEm": "2026-12-29T10:39:53Z",
+ "mudouEm": "2026-12-29T10:39:53Z"
 }
